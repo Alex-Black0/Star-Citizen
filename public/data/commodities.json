@@ -2,9 +2,9 @@
   "metadata": {
     "source": "UEX API 2.0 commodity price snapshot",
     "endpoint": "https://api.uexcorp.uk/2.0/commodities_prices_all",
-    "updatedAt": "2026-12-27T17:25:20.969Z",
+    "updatedAt": "2026-12-28T21:33:46.573Z",
     "authoritative": false,
-    "matchedRows": 1024,
+    "matchedRows": 1031,
     "note": "Community-maintained data. Buy is the lowest matched terminal buy price; sell is the highest matched terminal sell price for each mapped map location."
   },
   "locations": {
@@ -26,7 +26,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T13:20:40.000Z"
+        "updatedAt": "2026-12-27T19:39:34.000Z"
       },
       {
         "commodity": "Agricultural Supplies",
@@ -45,13 +45,13 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T13:21:09.000Z"
+        "updatedAt": "2026-12-27T19:39:53.000Z"
       },
       {
         "commodity": "Aluminum",
         "buy": null,
         "sell": 3800,
-        "stockScu": 9,
+        "stockScu": 8,
         "currency": "aUEC/SCU",
         "buyTerminal": null,
         "sellTerminal": "TDD Area 18",
@@ -64,7 +64,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T13:20:40.000Z"
+        "updatedAt": "2026-12-27T19:39:34.000Z"
       },
       {
         "commodity": "Ammonia",
@@ -83,7 +83,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T13:26:09.000Z"
+        "updatedAt": "2026-12-27T19:40:31.000Z"
       },
       {
         "commodity": "Aphorite",
@@ -102,7 +102,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T13:25:55.000Z"
+        "updatedAt": "2026-12-27T19:40:31.000Z"
       },
       {
         "commodity": "Argon",
@@ -121,7 +121,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T13:26:09.000Z"
+        "updatedAt": "2026-12-27T19:40:31.000Z"
       },
       {
         "commodity": "Aslarite",
@@ -140,7 +140,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T15:03:44.000Z"
+        "updatedAt": "2026-12-27T19:42:17.000Z"
       },
       {
         "commodity": "Astatine",
@@ -159,7 +159,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T13:21:18.000Z"
+        "updatedAt": "2026-12-27T19:40:02.000Z"
       },
       {
         "commodity": "Atlasium",
@@ -178,13 +178,13 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T13:25:55.000Z"
+        "updatedAt": "2026-12-27T19:40:23.000Z"
       },
       {
         "commodity": "Audio-Visual Equipment",
         "buy": null,
         "sell": 30000,
-        "stockScu": null,
+        "stockScu": 7,
         "currency": "aUEC/SCU",
         "buyTerminal": null,
         "sellTerminal": "TDD Area 18",
@@ -197,7 +197,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-26T05:32:26.000Z"
+        "updatedAt": "2026-12-27T19:41:25.000Z"
       },
       {
         "commodity": "Beradom",
@@ -216,7 +216,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T15:03:29.000Z"
+        "updatedAt": "2026-12-27T19:41:51.000Z"
       },
       {
         "commodity": "Beryl",
@@ -235,13 +235,13 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T13:22:54.000Z"
+        "updatedAt": "2026-12-27T19:40:15.000Z"
       },
       {
         "commodity": "Bexalite",
         "buy": null,
         "sell": 28000,
-        "stockScu": 41,
+        "stockScu": 302,
         "currency": "aUEC/SCU",
         "buyTerminal": null,
         "sellTerminal": "TDD Area 18",
@@ -254,7 +254,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T15:02:17.000Z"
+        "updatedAt": "2026-12-27T19:40:23.000Z"
       },
       {
         "commodity": "Bioplastic",
@@ -273,7 +273,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-26T05:30:29.000Z"
+        "updatedAt": "2026-12-27T19:41:07.000Z"
       },
       {
         "commodity": "Borase",
@@ -292,7 +292,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T13:22:54.000Z"
+        "updatedAt": "2026-12-27T19:40:15.000Z"
       },
       {
         "commodity": "Carbon",
@@ -311,7 +311,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T15:02:33.000Z"
+        "updatedAt": "2026-12-27T19:40:42.000Z"
       },
       {
         "commodity": "Carbon-Silk",
@@ -330,7 +330,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T15:03:08.000Z"
+        "updatedAt": "2026-12-27T19:41:14.000Z"
       },
       {
         "commodity": "Chlorine",
@@ -349,13 +349,13 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T13:21:18.000Z"
+        "updatedAt": "2026-12-27T19:40:02.000Z"
       },
       {
         "commodity": "Cobalt",
         "buy": null,
         "sell": 20000,
-        "stockScu": 52,
+        "stockScu": 27,
         "currency": "aUEC/SCU",
         "buyTerminal": null,
         "sellTerminal": "TDD Area 18",
@@ -368,7 +368,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T15:03:08.000Z"
+        "updatedAt": "2026-12-27T19:41:14.000Z"
       },
       {
         "commodity": "Compboard",
@@ -387,13 +387,13 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T13:25:55.000Z"
+        "updatedAt": "2026-12-27T19:40:31.000Z"
       },
       {
         "commodity": "Construction Materials",
         "buy": null,
         "sell": 12000,
-        "stockScu": 31,
+        "stockScu": 273,
         "currency": "aUEC/SCU",
         "buyTerminal": null,
         "sellTerminal": "TDD Area 18",
@@ -406,7 +406,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T15:02:49.000Z"
+        "updatedAt": "2026-12-23T13:32:19.000Z"
       },
       {
         "commodity": "Copper",
@@ -425,13 +425,13 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T13:25:46.000Z"
+        "updatedAt": "2026-12-27T19:40:23.000Z"
       },
       {
         "commodity": "Corundum",
         "buy": null,
         "sell": 3700,
-        "stockScu": 4,
+        "stockScu": 1,
         "currency": "aUEC/SCU",
         "buyTerminal": null,
         "sellTerminal": "TDD Area 18",
@@ -444,7 +444,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T13:20:51.000Z"
+        "updatedAt": "2026-12-27T19:39:34.000Z"
       },
       {
         "commodity": "Degnous Root",
@@ -463,7 +463,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T15:03:01.000Z"
+        "updatedAt": "2026-12-27T19:41:07.000Z"
       },
       {
         "commodity": "Diamond",
@@ -482,7 +482,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T13:20:51.000Z"
+        "updatedAt": "2026-12-27T19:39:34.000Z"
       },
       {
         "commodity": "Diamond Laminate",
@@ -501,7 +501,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-26T05:32:26.000Z"
+        "updatedAt": "2026-12-27T19:41:25.000Z"
       },
       {
         "commodity": "Distilled Spirits",
@@ -520,7 +520,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T13:21:09.000Z"
+        "updatedAt": "2026-12-27T19:39:53.000Z"
       },
       {
         "commodity": "Dolivine",
@@ -539,7 +539,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T15:03:21.000Z"
+        "updatedAt": "2026-12-27T19:41:40.000Z"
       },
       {
         "commodity": "Dymantium",
@@ -558,7 +558,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T15:03:08.000Z"
+        "updatedAt": "2026-12-27T19:41:14.000Z"
       },
       {
         "commodity": "DynaFlex",
@@ -577,7 +577,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T15:02:41.000Z"
+        "updatedAt": "2026-12-27T19:40:42.000Z"
       },
       {
         "commodity": "Feynmaline",
@@ -596,7 +596,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T15:03:36.000Z"
+        "updatedAt": "2026-12-27T19:41:51.000Z"
       },
       {
         "commodity": "Fluorine",
@@ -615,7 +615,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T13:21:29.000Z"
+        "updatedAt": "2026-12-27T19:40:02.000Z"
       },
       {
         "commodity": "Fresh Food",
@@ -634,7 +634,26 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T15:03:08.000Z"
+        "updatedAt": "2026-12-27T19:41:14.000Z"
+      },
+      {
+        "commodity": "Funt Cryptokey (Recalled)",
+        "buy": null,
+        "sell": 240000,
+        "stockScu": 1,
+        "currency": "aUEC/SCU",
+        "buyTerminal": null,
+        "sellTerminal": "TDD Area 18",
+        "containerSizes": [
+          32,
+          24,
+          16,
+          8,
+          4,
+          2,
+          1
+        ],
+        "updatedAt": "2026-12-26T05:43:10.000Z"
       },
       {
         "commodity": "Glacosite",
@@ -653,13 +672,13 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T15:03:36.000Z"
+        "updatedAt": "2026-12-27T19:41:59.000Z"
       },
       {
         "commodity": "Gold",
         "buy": null,
         "sell": 31000,
-        "stockScu": 747,
+        "stockScu": 840,
         "currency": "aUEC/SCU",
         "buyTerminal": null,
         "sellTerminal": "TDD Area 18",
@@ -672,7 +691,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T13:20:40.000Z"
+        "updatedAt": "2026-12-27T19:42:23.000Z"
       },
       {
         "commodity": "Golden Medmon",
@@ -691,7 +710,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-26T05:32:26.000Z"
+        "updatedAt": "2026-12-27T19:41:25.000Z"
       },
       {
         "commodity": "Hadanite",
@@ -710,7 +729,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T15:03:21.000Z"
+        "updatedAt": "2026-12-27T19:41:40.000Z"
       },
       {
         "commodity": "Heart of the Woods",
@@ -729,7 +748,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-26T05:32:26.000Z"
+        "updatedAt": "2026-12-27T19:41:25.000Z"
       },
       {
         "commodity": "Helium",
@@ -748,7 +767,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T15:02:41.000Z"
+        "updatedAt": "2026-12-27T19:40:49.000Z"
       },
       {
         "commodity": "Hephaestanite",
@@ -767,7 +786,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T15:02:17.000Z"
+        "updatedAt": "2026-12-27T19:40:23.000Z"
       },
       {
         "commodity": "Hydrogen",
@@ -786,7 +805,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T15:02:41.000Z"
+        "updatedAt": "2026-12-27T19:40:49.000Z"
       },
       {
         "commodity": "Hydrogen Fuel",
@@ -805,7 +824,26 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-19T07:49:12.000Z"
+        "updatedAt": "2026-12-28T04:46:36.000Z"
+      },
+      {
+        "commodity": "Icepick Cryptokey (Recalled)",
+        "buy": null,
+        "sell": 260000,
+        "stockScu": 1,
+        "currency": "aUEC/SCU",
+        "buyTerminal": null,
+        "sellTerminal": "TDD Area 18",
+        "containerSizes": [
+          32,
+          24,
+          16,
+          8,
+          4,
+          2,
+          1
+        ],
+        "updatedAt": "2026-12-26T05:43:10.000Z"
       },
       {
         "commodity": "Iodine",
@@ -824,7 +862,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T13:21:29.000Z"
+        "updatedAt": "2026-12-27T19:40:02.000Z"
       },
       {
         "commodity": "Iron",
@@ -843,7 +881,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T13:26:09.000Z"
+        "updatedAt": "2026-12-27T19:40:31.000Z"
       },
       {
         "commodity": "Janalite",
@@ -862,7 +900,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T15:03:21.000Z"
+        "updatedAt": "2026-12-27T19:41:40.000Z"
       },
       {
         "commodity": "Kopion Horn",
@@ -881,13 +919,13 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T15:03:21.000Z"
+        "updatedAt": "2026-12-27T19:41:40.000Z"
       },
       {
         "commodity": "Laranite",
         "buy": null,
         "sell": 8500,
-        "stockScu": 753,
+        "stockScu": 500,
         "currency": "aUEC/SCU",
         "buyTerminal": null,
         "sellTerminal": "TDD Area 18",
@@ -900,7 +938,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T13:21:09.000Z"
+        "updatedAt": "2026-12-27T19:39:53.000Z"
       },
       {
         "commodity": "Lindinium",
@@ -919,7 +957,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T15:03:36.000Z"
+        "updatedAt": "2026-12-27T19:41:59.000Z"
       },
       {
         "commodity": "Luminalia Gift",
@@ -938,7 +976,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T15:03:44.000Z"
+        "updatedAt": "2026-12-27T19:41:59.000Z"
       },
       {
         "commodity": "Marok Gem",
@@ -957,7 +995,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T15:03:29.000Z"
+        "updatedAt": "2026-12-27T19:41:40.000Z"
       },
       {
         "commodity": "Medical Supplies",
@@ -976,7 +1014,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T13:21:09.000Z"
+        "updatedAt": "2026-12-27T19:39:53.000Z"
       },
       {
         "commodity": "Mercury",
@@ -995,7 +1033,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T15:02:33.000Z"
+        "updatedAt": "2026-12-27T19:40:42.000Z"
       },
       {
         "commodity": "Methane",
@@ -1014,7 +1052,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T15:02:49.000Z"
+        "updatedAt": "2026-12-27T19:40:56.000Z"
       },
       {
         "commodity": "Neograph",
@@ -1033,7 +1071,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T15:03:29.000Z"
+        "updatedAt": "2026-12-27T19:41:51.000Z"
       },
       {
         "commodity": "Nitrogen",
@@ -1052,7 +1090,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-25T08:49:47.000Z"
+        "updatedAt": "2026-12-27T19:40:56.000Z"
       },
       {
         "commodity": "Omnapoxy",
@@ -1071,12 +1109,12 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T15:03:01.000Z"
+        "updatedAt": "2026-12-27T19:40:56.000Z"
       },
       {
         "commodity": "Ouratite",
         "buy": null,
-        "sell": 45000,
+        "sell": 46000,
         "stockScu": 11,
         "currency": "aUEC/SCU",
         "buyTerminal": null,
@@ -1090,7 +1128,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T15:03:44.000Z"
+        "updatedAt": "2026-12-27T19:42:17.000Z"
       },
       {
         "commodity": "Party Favors",
@@ -1109,7 +1147,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T15:03:29.000Z"
+        "updatedAt": "2026-12-27T19:41:51.000Z"
       },
       {
         "commodity": "Potassium",
@@ -1128,7 +1166,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T15:02:33.000Z"
+        "updatedAt": "2026-12-27T19:40:42.000Z"
       },
       {
         "commodity": "Pressurized Ice",
@@ -1147,7 +1185,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T15:02:41.000Z"
+        "updatedAt": "2026-12-27T19:40:49.000Z"
       },
       {
         "commodity": "Processed Food",
@@ -1165,7 +1203,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T13:20:05.000Z"
+        "updatedAt": "2026-12-27T19:39:25.000Z"
       },
       {
         "commodity": "Prota",
@@ -1184,7 +1222,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-26T05:32:26.000Z"
+        "updatedAt": "2026-12-27T19:41:25.000Z"
       },
       {
         "commodity": "Quantainium",
@@ -1203,7 +1241,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T15:03:13.000Z"
+        "updatedAt": "2026-12-27T19:41:32.000Z"
       },
       {
         "commodity": "Quantum Fuel",
@@ -1222,7 +1260,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-19T07:49:12.000Z"
+        "updatedAt": "2026-12-28T04:46:36.000Z"
       },
       {
         "commodity": "Quartz",
@@ -1241,7 +1279,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T13:20:51.000Z"
+        "updatedAt": "2026-12-27T19:39:53.000Z"
       },
       {
         "commodity": "Ranta Dung",
@@ -1260,7 +1298,26 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T15:03:13.000Z"
+        "updatedAt": "2026-12-27T19:41:32.000Z"
+      },
+      {
+        "commodity": "Re-Authorizer Cryptokey (Recalled)",
+        "buy": null,
+        "sell": 290000,
+        "stockScu": 1,
+        "currency": "aUEC/SCU",
+        "buyTerminal": null,
+        "sellTerminal": "TDD Area 18",
+        "containerSizes": [
+          32,
+          24,
+          16,
+          8,
+          4,
+          2,
+          1
+        ],
+        "updatedAt": "2026-12-26T05:40:51.000Z"
       },
       {
         "commodity": "Recycled Material Composite",
@@ -1279,7 +1336,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T15:03:13.000Z"
+        "updatedAt": "2026-12-28T04:46:42.000Z"
       },
       {
         "commodity": "Revenant Tree Pollen",
@@ -1298,7 +1355,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T13:22:54.000Z"
+        "updatedAt": "2026-12-27T19:40:15.000Z"
       },
       {
         "commodity": "Riccite",
@@ -1317,7 +1374,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T15:03:08.000Z"
+        "updatedAt": "2026-12-27T19:41:14.000Z"
       },
       {
         "commodity": "Sadaryx",
@@ -1336,13 +1393,13 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T15:03:44.000Z"
+        "updatedAt": "2026-12-27T19:42:17.000Z"
       },
       {
         "commodity": "Scrap",
         "buy": null,
-        "sell": 3600,
-        "stockScu": 1317,
+        "sell": 3500,
+        "stockScu": 1345,
         "currency": "aUEC/SCU",
         "buyTerminal": null,
         "sellTerminal": "TDD Area 18",
@@ -1355,7 +1412,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T15:03:01.000Z"
+        "updatedAt": "2026-12-27T19:41:07.000Z"
       },
       {
         "commodity": "Ship Ammunition",
@@ -1374,7 +1431,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T15:02:33.000Z"
+        "updatedAt": "2026-12-27T19:40:42.000Z"
       },
       {
         "commodity": "Ship Ammunition - Size 1",
@@ -1393,7 +1450,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-19T07:49:12.000Z"
+        "updatedAt": "2026-12-28T04:46:21.000Z"
       },
       {
         "commodity": "Ship Ammunition - Size 2",
@@ -1412,7 +1469,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-19T07:49:12.000Z"
+        "updatedAt": "2026-12-28T04:46:21.000Z"
       },
       {
         "commodity": "Ship Ammunition - Size 3",
@@ -1431,7 +1488,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-19T07:49:12.000Z"
+        "updatedAt": "2026-12-28T04:46:21.000Z"
       },
       {
         "commodity": "Ship Ammunition - Size 4",
@@ -1450,7 +1507,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-19T07:49:12.000Z"
+        "updatedAt": "2026-12-28T04:03:17.000Z"
       },
       {
         "commodity": "Ship Ammunition - Size 5",
@@ -1469,7 +1526,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-19T07:49:12.000Z"
+        "updatedAt": "2026-12-28T04:03:17.000Z"
       },
       {
         "commodity": "Ship Ammunition - Size 6",
@@ -1488,7 +1545,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-19T07:49:12.000Z"
+        "updatedAt": "2026-12-28T04:03:17.000Z"
       },
       {
         "commodity": "Ship Ammunition - Size 7",
@@ -1507,7 +1564,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-19T07:49:12.000Z"
+        "updatedAt": "2026-12-28T04:03:17.000Z"
       },
       {
         "commodity": "Ship Decoy Countermeasures",
@@ -1526,7 +1583,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-19T07:49:12.000Z"
+        "updatedAt": "2026-12-28T04:46:36.000Z"
       },
       {
         "commodity": "Ship Noise Countermeasures",
@@ -1545,7 +1602,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-19T07:49:12.000Z"
+        "updatedAt": "2026-12-28T04:46:36.000Z"
       },
       {
         "commodity": "Silicon",
@@ -1564,7 +1621,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T15:02:41.000Z"
+        "updatedAt": "2026-12-27T19:40:49.000Z"
       },
       {
         "commodity": "Souvenirs",
@@ -1583,7 +1640,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T15:03:29.000Z"
+        "updatedAt": "2026-12-27T19:41:51.000Z"
       },
       {
         "commodity": "Steel",
@@ -1602,7 +1659,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T15:02:49.000Z"
+        "updatedAt": "2026-12-27T19:40:49.000Z"
       },
       {
         "commodity": "Stileron",
@@ -1621,7 +1678,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T15:03:13.000Z"
+        "updatedAt": "2026-12-27T19:41:32.000Z"
       },
       {
         "commodity": "Stims",
@@ -1640,7 +1697,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T13:21:18.000Z"
+        "updatedAt": "2026-12-27T19:40:02.000Z"
       },
       {
         "commodity": "Sunset Berries",
@@ -1659,7 +1716,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T15:03:13.000Z"
+        "updatedAt": "2026-12-27T19:41:32.000Z"
       },
       {
         "commodity": "Taranite",
@@ -1678,7 +1735,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T13:25:55.000Z"
+        "updatedAt": "2026-12-27T19:40:23.000Z"
       },
       {
         "commodity": "Thermalfoam",
@@ -1697,7 +1754,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T15:03:01.000Z"
+        "updatedAt": "2026-12-27T19:41:07.000Z"
       },
       {
         "commodity": "Tin",
@@ -1716,7 +1773,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T15:02:49.000Z"
+        "updatedAt": "2026-12-27T19:40:56.000Z"
       },
       {
         "commodity": "Titanium",
@@ -1735,7 +1792,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T13:20:40.000Z"
+        "updatedAt": "2026-12-27T19:39:34.000Z"
       },
       {
         "commodity": "Torite",
@@ -1754,7 +1811,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T15:03:36.000Z"
+        "updatedAt": "2026-12-27T19:41:59.000Z"
       },
       {
         "commodity": "Tungsten",
@@ -1773,7 +1830,26 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T13:21:29.000Z"
+        "updatedAt": "2026-12-27T19:40:15.000Z"
+      },
+      {
+        "commodity": "Walesko Cryptokey (Recalled)",
+        "buy": null,
+        "sell": 200000,
+        "stockScu": 1,
+        "currency": "aUEC/SCU",
+        "buyTerminal": null,
+        "sellTerminal": "TDD Area 18",
+        "containerSizes": [
+          32,
+          24,
+          16,
+          8,
+          4,
+          2,
+          1
+        ],
+        "updatedAt": "2026-12-26T05:40:51.000Z"
       },
       {
         "commodity": "Waste",
@@ -1792,7 +1868,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T13:22:54.000Z"
+        "updatedAt": "2026-12-28T04:46:21.000Z"
       },
       {
         "commodity": "Xa'Pyen",
@@ -1811,7 +1887,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T15:03:01.000Z"
+        "updatedAt": "2026-12-27T19:41:07.000Z"
       },
       {
         "commodity": "Year of the Rat Envelope",
@@ -1830,7 +1906,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T15:03:36.000Z"
+        "updatedAt": "2026-12-27T19:41:59.000Z"
       }
     ],
     "new-babbage": [
@@ -1851,7 +1927,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T03:36:00.000Z"
+        "updatedAt": "2026-12-28T14:07:12.000Z"
       },
       {
         "commodity": "Agricultural Supplies",
@@ -1870,13 +1946,13 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T03:35:57.000Z"
+        "updatedAt": "2026-12-28T14:07:03.000Z"
       },
       {
         "commodity": "Aluminum",
         "buy": null,
         "sell": 3800,
-        "stockScu": 1,
+        "stockScu": 2200,
         "currency": "aUEC/SCU",
         "buyTerminal": null,
         "sellTerminal": "TDD New Babbage",
@@ -1889,7 +1965,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T03:35:57.000Z"
+        "updatedAt": "2026-12-27T22:17:08.000Z"
       },
       {
         "commodity": "Ammonia",
@@ -1908,7 +1984,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T03:36:32.000Z"
+        "updatedAt": "2026-12-28T14:07:47.000Z"
       },
       {
         "commodity": "Aphorite",
@@ -1927,7 +2003,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T03:36:28.000Z"
+        "updatedAt": "2026-12-28T14:07:41.000Z"
       },
       {
         "commodity": "Argon",
@@ -1946,7 +2022,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T03:36:32.000Z"
+        "updatedAt": "2026-12-28T14:07:47.000Z"
       },
       {
         "commodity": "Aslarite",
@@ -1965,7 +2041,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T03:37:22.000Z"
+        "updatedAt": "2026-12-28T14:09:17.000Z"
       },
       {
         "commodity": "Astatine",
@@ -1984,12 +2060,12 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T03:35:57.000Z"
+        "updatedAt": "2026-12-28T14:07:03.000Z"
       },
       {
         "commodity": "Atlasium",
         "buy": null,
-        "sell": 89000,
+        "sell": 87000,
         "stockScu": 10,
         "currency": "aUEC/SCU",
         "buyTerminal": null,
@@ -2003,7 +2079,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T03:36:23.000Z"
+        "updatedAt": "2026-12-28T14:07:33.000Z"
       },
       {
         "commodity": "Audio-Visual Equipment",
@@ -2022,7 +2098,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T03:36:58.000Z"
+        "updatedAt": "2026-12-28T14:08:35.000Z"
       },
       {
         "commodity": "Beradom",
@@ -2041,7 +2117,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T03:37:17.000Z"
+        "updatedAt": "2026-12-28T14:09:03.000Z"
       },
       {
         "commodity": "Beryl",
@@ -2060,13 +2136,13 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T03:36:10.000Z"
+        "updatedAt": "2026-12-28T14:07:19.000Z"
       },
       {
         "commodity": "Bexalite",
         "buy": null,
-        "sell": 28000,
-        "stockScu": 305,
+        "sell": 29000,
+        "stockScu": 294,
         "currency": "aUEC/SCU",
         "buyTerminal": null,
         "sellTerminal": "TDD New Babbage",
@@ -2079,7 +2155,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T03:36:23.000Z"
+        "updatedAt": "2026-12-28T14:07:41.000Z"
       },
       {
         "commodity": "Bioplastic",
@@ -2098,7 +2174,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T03:36:49.000Z"
+        "updatedAt": "2026-12-28T14:08:22.000Z"
       },
       {
         "commodity": "Borase",
@@ -2117,7 +2193,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T03:36:28.000Z"
+        "updatedAt": "2026-12-28T14:07:41.000Z"
       },
       {
         "commodity": "Carbon",
@@ -2136,13 +2212,13 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T03:36:32.000Z"
+        "updatedAt": "2026-12-28T14:07:47.000Z"
       },
       {
         "commodity": "Carbon-Silk",
         "buy": null,
         "sell": 20000,
-        "stockScu": 206,
+        "stockScu": 70,
         "currency": "aUEC/SCU",
         "buyTerminal": null,
         "sellTerminal": "TDD New Babbage",
@@ -2155,7 +2231,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T03:36:53.000Z"
+        "updatedAt": "2026-12-28T14:08:22.000Z"
       },
       {
         "commodity": "Chlorine",
@@ -2174,7 +2250,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T03:36:00.000Z"
+        "updatedAt": "2026-12-28T14:07:12.000Z"
       },
       {
         "commodity": "Cobalt",
@@ -2193,7 +2269,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T03:36:53.000Z"
+        "updatedAt": "2026-12-28T14:08:22.000Z"
       },
       {
         "commodity": "Compboard",
@@ -2212,13 +2288,13 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T03:36:28.000Z"
+        "updatedAt": "2026-12-28T14:07:47.000Z"
       },
       {
         "commodity": "Construction Materials",
         "buy": null,
         "sell": 12000,
-        "stockScu": 571,
+        "stockScu": 84,
         "currency": "aUEC/SCU",
         "buyTerminal": null,
         "sellTerminal": "TDD New Babbage",
@@ -2231,7 +2307,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T03:36:45.000Z"
+        "updatedAt": "2026-12-28T14:08:01.000Z"
       },
       {
         "commodity": "Copper",
@@ -2250,7 +2326,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T03:36:28.000Z"
+        "updatedAt": "2026-12-28T14:07:41.000Z"
       },
       {
         "commodity": "Corundum",
@@ -2269,7 +2345,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T03:36:15.000Z"
+        "updatedAt": "2026-12-28T14:07:19.000Z"
       },
       {
         "commodity": "Degnous Root",
@@ -2288,7 +2364,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T03:36:49.000Z"
+        "updatedAt": "2026-12-28T14:08:22.000Z"
       },
       {
         "commodity": "Diamond",
@@ -2307,7 +2383,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T03:36:15.000Z"
+        "updatedAt": "2026-12-28T14:07:26.000Z"
       },
       {
         "commodity": "Diamond Laminate",
@@ -2326,7 +2402,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T03:36:58.000Z"
+        "updatedAt": "2026-12-28T14:08:35.000Z"
       },
       {
         "commodity": "Distilled Spirits",
@@ -2345,7 +2421,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T03:36:19.000Z"
+        "updatedAt": "2026-12-28T14:07:26.000Z"
       },
       {
         "commodity": "Dolivine",
@@ -2364,13 +2440,13 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T03:37:07.000Z"
+        "updatedAt": "2026-12-28T14:08:56.000Z"
       },
       {
         "commodity": "Dymantium",
         "buy": null,
-        "sell": 23000,
-        "stockScu": 54,
+        "sell": 22000,
+        "stockScu": 46,
         "currency": "aUEC/SCU",
         "buyTerminal": null,
         "sellTerminal": "TDD New Babbage",
@@ -2383,7 +2459,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T03:36:53.000Z"
+        "updatedAt": "2026-12-28T14:08:22.000Z"
       },
       {
         "commodity": "DynaFlex",
@@ -2402,7 +2478,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-25T19:36:53.000Z"
+        "updatedAt": "2026-12-28T14:08:01.000Z"
       },
       {
         "commodity": "Feynmaline",
@@ -2421,7 +2497,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T03:37:17.000Z"
+        "updatedAt": "2026-12-28T14:09:10.000Z"
       },
       {
         "commodity": "Fluorine",
@@ -2440,13 +2516,13 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T03:36:00.000Z"
+        "updatedAt": "2026-12-28T14:07:12.000Z"
       },
       {
         "commodity": "Fresh Food",
         "buy": null,
-        "sell": 24000,
-        "stockScu": 75,
+        "sell": 22000,
+        "stockScu": 121,
         "currency": "aUEC/SCU",
         "buyTerminal": null,
         "sellTerminal": "TDD New Babbage",
@@ -2459,13 +2535,13 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T03:36:53.000Z"
+        "updatedAt": "2026-12-28T14:08:35.000Z"
       },
       {
         "commodity": "Funt Cryptokey (Recalled)",
         "buy": null,
         "sell": 240000,
-        "stockScu": null,
+        "stockScu": 1,
         "currency": "aUEC/SCU",
         "buyTerminal": null,
         "sellTerminal": "TDD New Babbage",
@@ -2478,7 +2554,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-25T19:36:53.000Z"
+        "updatedAt": "2026-12-28T14:09:24.000Z"
       },
       {
         "commodity": "Glacosite",
@@ -2497,13 +2573,13 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T03:37:17.000Z"
+        "updatedAt": "2026-12-28T14:09:10.000Z"
       },
       {
         "commodity": "Gold",
         "buy": null,
         "sell": 30000,
-        "stockScu": 746,
+        "stockScu": 591,
         "currency": "aUEC/SCU",
         "buyTerminal": null,
         "sellTerminal": "TDD New Babbage",
@@ -2516,7 +2592,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T03:36:10.000Z"
+        "updatedAt": "2026-12-28T14:07:19.000Z"
       },
       {
         "commodity": "Golden Medmon",
@@ -2535,13 +2611,13 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T03:36:58.000Z"
+        "updatedAt": "2026-12-28T14:08:35.000Z"
       },
       {
         "commodity": "Hadanite",
         "buy": null,
         "sell": 410000,
-        "stockScu": 6,
+        "stockScu": 4,
         "currency": "aUEC/SCU",
         "buyTerminal": null,
         "sellTerminal": "TDD New Babbage",
@@ -2554,7 +2630,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T03:37:07.000Z"
+        "updatedAt": "2026-12-28T14:08:56.000Z"
       },
       {
         "commodity": "Heart of the Woods",
@@ -2573,7 +2649,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-25T19:36:53.000Z"
+        "updatedAt": "2026-12-28T14:08:47.000Z"
       },
       {
         "commodity": "Helium",
@@ -2592,13 +2668,13 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T03:36:41.000Z"
+        "updatedAt": "2026-12-28T14:08:01.000Z"
       },
       {
         "commodity": "Hephaestanite",
         "buy": null,
-        "sell": 5400,
-        "stockScu": 151,
+        "sell": 5300,
+        "stockScu": 498,
         "currency": "aUEC/SCU",
         "buyTerminal": null,
         "sellTerminal": "TDD New Babbage",
@@ -2611,7 +2687,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T03:36:23.000Z"
+        "updatedAt": "2026-12-28T14:07:41.000Z"
       },
       {
         "commodity": "Hydrogen",
@@ -2630,7 +2706,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T03:35:57.000Z"
+        "updatedAt": "2026-12-28T14:07:03.000Z"
       },
       {
         "commodity": "Hydrogen Fuel",
@@ -2668,7 +2744,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-25T19:36:53.000Z"
+        "updatedAt": "2026-12-27T22:19:04.000Z"
       },
       {
         "commodity": "Iodine",
@@ -2687,13 +2763,13 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T03:36:00.000Z"
+        "updatedAt": "2026-12-28T14:07:12.000Z"
       },
       {
         "commodity": "Iron",
         "buy": null,
         "sell": 3400,
-        "stockScu": 3,
+        "stockScu": 13,
         "currency": "aUEC/SCU",
         "buyTerminal": null,
         "sellTerminal": "TDD New Babbage",
@@ -2706,7 +2782,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T03:36:32.000Z"
+        "updatedAt": "2026-12-28T14:07:47.000Z"
       },
       {
         "commodity": "Janalite",
@@ -2725,7 +2801,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-25T19:36:53.000Z"
+        "updatedAt": "2026-12-28T14:08:56.000Z"
       },
       {
         "commodity": "Kopion Horn",
@@ -2744,13 +2820,13 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T03:37:11.000Z"
+        "updatedAt": "2026-12-28T14:09:03.000Z"
       },
       {
         "commodity": "Laranite",
         "buy": null,
         "sell": 8500,
-        "stockScu": 663,
+        "stockScu": 309,
         "currency": "aUEC/SCU",
         "buyTerminal": null,
         "sellTerminal": "TDD New Babbage",
@@ -2763,7 +2839,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T03:36:15.000Z"
+        "updatedAt": "2026-12-28T14:07:26.000Z"
       },
       {
         "commodity": "Lindinium",
@@ -2782,7 +2858,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T03:37:17.000Z"
+        "updatedAt": "2026-12-28T14:09:10.000Z"
       },
       {
         "commodity": "Luminalia Gift",
@@ -2801,7 +2877,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T03:37:22.000Z"
+        "updatedAt": "2026-12-28T14:09:17.000Z"
       },
       {
         "commodity": "Marok Gem",
@@ -2820,13 +2896,13 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T03:37:11.000Z"
+        "updatedAt": "2026-12-28T14:09:03.000Z"
       },
       {
         "commodity": "Medical Supplies",
         "buy": null,
-        "sell": 5500,
-        "stockScu": 169,
+        "sell": 4600,
+        "stockScu": 367,
         "currency": "aUEC/SCU",
         "buyTerminal": null,
         "sellTerminal": "TDD New Babbage",
@@ -2839,7 +2915,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T03:36:00.000Z"
+        "updatedAt": "2026-12-28T14:07:12.000Z"
       },
       {
         "commodity": "Mercury",
@@ -2858,7 +2934,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T03:36:37.000Z"
+        "updatedAt": "2026-12-28T14:07:54.000Z"
       },
       {
         "commodity": "Methane",
@@ -2877,7 +2953,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T03:36:45.000Z"
+        "updatedAt": "2026-12-28T14:08:10.000Z"
       },
       {
         "commodity": "Nitrogen",
@@ -2896,7 +2972,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T03:36:45.000Z"
+        "updatedAt": "2026-12-28T14:08:10.000Z"
       },
       {
         "commodity": "Omnapoxy",
@@ -2915,13 +2991,13 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T03:36:45.000Z"
+        "updatedAt": "2026-12-28T14:08:10.000Z"
       },
       {
         "commodity": "Ouratite",
         "buy": null,
         "sell": 46000,
-        "stockScu": 23,
+        "stockScu": 1,
         "currency": "aUEC/SCU",
         "buyTerminal": null,
         "sellTerminal": "TDD New Babbage",
@@ -2934,7 +3010,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T03:37:28.000Z"
+        "updatedAt": "2026-12-28T14:09:17.000Z"
       },
       {
         "commodity": "Party Favors",
@@ -2953,7 +3029,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T03:37:11.000Z"
+        "updatedAt": "2026-12-28T14:09:03.000Z"
       },
       {
         "commodity": "Potassium",
@@ -2972,13 +3048,13 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T03:36:37.000Z"
+        "updatedAt": "2026-12-28T14:07:54.000Z"
       },
       {
         "commodity": "Pressurized Ice",
         "buy": null,
         "sell": 5100,
-        "stockScu": 278,
+        "stockScu": 47,
         "currency": "aUEC/SCU",
         "buyTerminal": null,
         "sellTerminal": "TDD New Babbage",
@@ -2991,7 +3067,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T03:36:41.000Z"
+        "updatedAt": "2026-12-28T14:08:01.000Z"
       },
       {
         "commodity": "Processed Food",
@@ -3010,7 +3086,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T03:35:57.000Z"
+        "updatedAt": "2026-12-28T14:07:03.000Z"
       },
       {
         "commodity": "Prota",
@@ -3029,13 +3105,13 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T03:37:02.000Z"
+        "updatedAt": "2026-12-28T14:08:47.000Z"
       },
       {
         "commodity": "Quantainium",
         "buy": null,
-        "sell": 150000,
-        "stockScu": 93,
+        "sell": 140000,
+        "stockScu": 73,
         "currency": "aUEC/SCU",
         "buyTerminal": null,
         "sellTerminal": "TDD New Babbage",
@@ -3048,7 +3124,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T03:37:02.000Z"
+        "updatedAt": "2026-12-28T14:08:47.000Z"
       },
       {
         "commodity": "Quantum Fuel",
@@ -3086,7 +3162,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T03:36:15.000Z"
+        "updatedAt": "2026-12-28T14:07:26.000Z"
       },
       {
         "commodity": "Ranta Dung",
@@ -3105,13 +3181,13 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T03:37:02.000Z"
+        "updatedAt": "2026-12-28T14:08:47.000Z"
       },
       {
         "commodity": "Re-Authorizer Cryptokey (Recalled)",
         "buy": null,
         "sell": 190000,
-        "stockScu": null,
+        "stockScu": 1,
         "currency": "aUEC/SCU",
         "buyTerminal": null,
         "sellTerminal": "TDD New Babbage",
@@ -3124,13 +3200,13 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T03:37:28.000Z"
+        "updatedAt": "2026-12-27T22:18:55.000Z"
       },
       {
         "commodity": "Recycled Material Composite",
         "buy": 7587,
         "sell": 6000,
-        "stockScu": 125,
+        "stockScu": 121,
         "currency": "aUEC/SCU",
         "buyTerminal": "MTP New Babbage",
         "sellTerminal": "TDD New Babbage",
@@ -3143,7 +3219,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T03:37:02.000Z"
+        "updatedAt": "2026-12-28T14:08:47.000Z"
       },
       {
         "commodity": "Revenant Tree Pollen",
@@ -3162,7 +3238,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T03:36:19.000Z"
+        "updatedAt": "2026-12-28T14:07:33.000Z"
       },
       {
         "commodity": "Riccite",
@@ -3181,7 +3257,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T03:36:58.000Z"
+        "updatedAt": "2026-12-28T14:08:35.000Z"
       },
       {
         "commodity": "Sadaryx",
@@ -3200,13 +3276,13 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T03:37:22.000Z"
+        "updatedAt": "2026-12-28T14:09:17.000Z"
       },
       {
         "commodity": "Scrap",
         "buy": null,
-        "sell": 3600,
-        "stockScu": 43,
+        "sell": 3500,
+        "stockScu": 2480,
         "currency": "aUEC/SCU",
         "buyTerminal": null,
         "sellTerminal": "TDD New Babbage",
@@ -3219,13 +3295,13 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-25T19:36:54.000Z"
+        "updatedAt": "2026-12-28T14:07:26.000Z"
       },
       {
         "commodity": "Ship Ammunition",
         "buy": null,
         "sell": 12,
-        "stockScu": 6,
+        "stockScu": 16,
         "currency": "aUEC/SCU",
         "buyTerminal": null,
         "sellTerminal": "TDD New Babbage",
@@ -3238,7 +3314,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T03:36:37.000Z"
+        "updatedAt": "2026-12-28T14:07:54.000Z"
       },
       {
         "commodity": "Ship Ammunition - Size 1",
@@ -3428,7 +3504,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T03:36:41.000Z"
+        "updatedAt": "2026-12-28T14:08:01.000Z"
       },
       {
         "commodity": "Souvenirs",
@@ -3447,7 +3523,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T03:37:11.000Z"
+        "updatedAt": "2026-12-28T14:09:03.000Z"
       },
       {
         "commodity": "Steel",
@@ -3466,13 +3542,13 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T03:36:41.000Z"
+        "updatedAt": "2026-12-28T14:07:54.000Z"
       },
       {
         "commodity": "Stileron",
         "buy": null,
         "sell": 140000,
-        "stockScu": 31,
+        "stockScu": 3,
         "currency": "aUEC/SCU",
         "buyTerminal": null,
         "sellTerminal": "TDD New Babbage",
@@ -3485,13 +3561,13 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T03:37:07.000Z"
+        "updatedAt": "2026-12-28T14:08:56.000Z"
       },
       {
         "commodity": "Stims",
         "buy": null,
         "sell": 5300,
-        "stockScu": 23,
+        "stockScu": 2,
         "currency": "aUEC/SCU",
         "buyTerminal": null,
         "sellTerminal": "TDD New Babbage",
@@ -3504,7 +3580,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T03:36:19.000Z"
+        "updatedAt": "2026-12-28T14:07:33.000Z"
       },
       {
         "commodity": "Sunset Berries",
@@ -3523,13 +3599,13 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T03:37:07.000Z"
+        "updatedAt": "2026-12-28T14:08:56.000Z"
       },
       {
         "commodity": "Taranite",
         "buy": null,
         "sell": 28000,
-        "stockScu": 351,
+        "stockScu": 219,
         "currency": "aUEC/SCU",
         "buyTerminal": null,
         "sellTerminal": "TDD New Babbage",
@@ -3542,7 +3618,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T03:36:23.000Z"
+        "updatedAt": "2026-12-28T14:07:33.000Z"
       },
       {
         "commodity": "Thermalfoam",
@@ -3561,13 +3637,13 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T03:36:49.000Z"
+        "updatedAt": "2026-12-28T14:08:10.000Z"
       },
       {
         "commodity": "Tin",
         "buy": null,
         "sell": 4000,
-        "stockScu": 1,
+        "stockScu": 9,
         "currency": "aUEC/SCU",
         "buyTerminal": null,
         "sellTerminal": "TDD New Babbage",
@@ -3580,7 +3656,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T03:36:37.000Z"
+        "updatedAt": "2026-12-28T14:07:54.000Z"
       },
       {
         "commodity": "Titanium",
@@ -3599,7 +3675,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T03:36:10.000Z"
+        "updatedAt": "2026-12-28T14:07:19.000Z"
       },
       {
         "commodity": "Torite",
@@ -3618,13 +3694,13 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T03:37:17.000Z"
+        "updatedAt": "2026-12-28T14:09:10.000Z"
       },
       {
         "commodity": "Tungsten",
         "buy": null,
         "sell": 10000,
-        "stockScu": 5377,
+        "stockScu": 3769,
         "currency": "aUEC/SCU",
         "buyTerminal": null,
         "sellTerminal": "TDD New Babbage",
@@ -3637,13 +3713,13 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T03:36:10.000Z"
+        "updatedAt": "2026-12-28T14:07:19.000Z"
       },
       {
         "commodity": "Walesko Cryptokey (Recalled)",
         "buy": null,
         "sell": 200000,
-        "stockScu": null,
+        "stockScu": 1,
         "currency": "aUEC/SCU",
         "buyTerminal": null,
         "sellTerminal": "TDD New Babbage",
@@ -3656,7 +3732,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T03:37:28.000Z"
+        "updatedAt": "2026-12-28T14:09:24.000Z"
       },
       {
         "commodity": "Waste",
@@ -3675,7 +3751,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T03:36:19.000Z"
+        "updatedAt": "2026-12-27T22:17:37.000Z"
       },
       {
         "commodity": "Xa'Pyen",
@@ -3694,7 +3770,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T03:36:49.000Z"
+        "updatedAt": "2026-12-28T14:08:10.000Z"
       },
       {
         "commodity": "Year of the Rat Envelope",
@@ -3713,7 +3789,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T03:37:22.000Z"
+        "updatedAt": "2026-12-28T14:09:10.000Z"
       }
     ],
     "baijini-point": [
@@ -3807,7 +3883,7 @@
           16,
           8
         ],
-        "updatedAt": "2026-12-27T14:33:08.000Z"
+        "updatedAt": "2026-12-28T21:18:28.000Z"
       },
       {
         "commodity": "Copper",
@@ -3842,7 +3918,7 @@
           16,
           8
         ],
-        "updatedAt": "2026-12-27T14:32:58.000Z"
+        "updatedAt": "2026-12-28T21:18:28.000Z"
       },
       {
         "commodity": "Distilled Spirits",
@@ -3973,7 +4049,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T14:32:58.000Z"
+        "updatedAt": "2026-12-28T21:18:14.000Z"
       },
       {
         "commodity": "Hydrogen",
@@ -4073,8 +4149,8 @@
       {
         "commodity": "Pressurized Ice",
         "buy": null,
-        "sell": 6100,
-        "stockScu": 376,
+        "sell": 6300,
+        "stockScu": 1048,
         "currency": "aUEC/SCU",
         "buyTerminal": null,
         "sellTerminal": "Baijini Point",
@@ -4087,7 +4163,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T12:42:22.000Z"
+        "updatedAt": "2026-12-23T21:21:54.000Z"
       },
       {
         "commodity": "Quantum Fuel",
@@ -4142,7 +4218,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T14:32:58.000Z"
+        "updatedAt": "2026-12-28T21:18:14.000Z"
       },
       {
         "commodity": "Ship Ammunition - Size 1",
@@ -4329,7 +4405,7 @@
           16,
           8
         ],
-        "updatedAt": "2026-12-27T14:32:58.000Z"
+        "updatedAt": "2026-12-28T21:18:14.000Z"
       },
       {
         "commodity": "Souvenirs",
@@ -4402,7 +4478,7 @@
           16,
           8
         ],
-        "updatedAt": "2026-12-27T14:33:08.000Z"
+        "updatedAt": "2026-12-28T21:18:28.000Z"
       },
       {
         "commodity": "Waste",
@@ -4421,7 +4497,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T12:41:43.000Z"
+        "updatedAt": "2026-12-28T21:18:14.000Z"
       },
       {
         "commodity": "Year of the Rat Envelope",
@@ -4459,7 +4535,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-23T14:15:54.000Z"
+        "updatedAt": "2026-12-28T20:12:23.000Z"
       },
       {
         "commodity": "Aphorite",
@@ -4477,7 +4553,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T08:40:25.000Z"
+        "updatedAt": "2026-12-28T20:12:44.000Z"
       },
       {
         "commodity": "Astatine",
@@ -4525,7 +4601,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T08:40:19.000Z"
+        "updatedAt": "2026-12-28T20:12:37.000Z"
       },
       {
         "commodity": "Dolivine",
@@ -4543,7 +4619,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T08:40:25.000Z"
+        "updatedAt": "2026-12-28T20:12:44.000Z"
       },
       {
         "commodity": "Hadanite",
@@ -4561,11 +4637,11 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T08:40:19.000Z"
+        "updatedAt": "2026-12-28T20:12:37.000Z"
       },
       {
         "commodity": "Iodine",
-        "buy": 7333,
+        "buy": 9667,
         "sell": null,
         "stockScu": 61,
         "currency": "aUEC/SCU",
@@ -4577,7 +4653,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-26T23:29:32.000Z"
+        "updatedAt": "2026-12-27T08:40:13.000Z"
       },
       {
         "commodity": "Jaclium (Ore)",
@@ -4595,7 +4671,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-20T15:53:57.000Z"
+        "updatedAt": "2026-12-28T16:47:37.000Z"
       },
       {
         "commodity": "Janalite",
@@ -4613,7 +4689,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-25T03:48:39.000Z"
+        "updatedAt": "2026-12-28T20:12:44.000Z"
       },
       {
         "commodity": "Laranite",
@@ -4630,7 +4706,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T16:10:53.000Z"
+        "updatedAt": "2026-12-28T16:46:50.000Z"
       },
       {
         "commodity": "Processed Food",
@@ -4648,7 +4724,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T08:40:19.000Z"
+        "updatedAt": "2026-12-28T20:12:37.000Z"
       },
       {
         "commodity": "Quantainium",
@@ -4667,7 +4743,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-25T03:48:24.000Z"
+        "updatedAt": "2026-12-28T20:12:37.000Z"
       },
       {
         "commodity": "Quartz",
@@ -4681,16 +4757,16 @@
           16,
           8
         ],
-        "updatedAt": "2026-12-27T16:10:53.000Z"
+        "updatedAt": "2026-12-28T06:50:48.000Z"
       },
       {
         "commodity": "Riccite",
         "buy": null,
-        "sell": 84000,
-        "stockScu": 85,
+        "sell": 82000,
+        "stockScu": 67,
         "currency": "aUEC/SCU",
         "buyTerminal": null,
-        "sellTerminal": "ArcCorp 141",
+        "sellTerminal": "ArcCorp 157",
         "containerSizes": [
           16,
           8,
@@ -4698,7 +4774,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-25T03:48:34.000Z"
+        "updatedAt": "2026-12-28T20:12:44.000Z"
       },
       {
         "commodity": "Saldynium (Ore)",
@@ -4716,7 +4792,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-20T15:53:57.000Z"
+        "updatedAt": "2026-12-28T16:47:37.000Z"
       },
       {
         "commodity": "Stileron",
@@ -4733,7 +4809,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-25T03:48:34.000Z"
+        "updatedAt": "2026-12-28T20:12:44.000Z"
       },
       {
         "commodity": "Stims",
@@ -4751,11 +4827,11 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T08:40:19.000Z"
+        "updatedAt": "2026-12-28T20:12:37.000Z"
       },
       {
         "commodity": "Tungsten",
-        "buy": 8265,
+        "buy": 8255,
         "sell": null,
         "stockScu": 228,
         "currency": "aUEC/SCU",
@@ -4767,7 +4843,7 @@
           8,
           4
         ],
-        "updatedAt": "2026-12-27T16:10:53.000Z"
+        "updatedAt": "2026-12-28T16:46:50.000Z"
       },
       {
         "commodity": "Waste",
@@ -4785,7 +4861,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T16:10:53.000Z"
+        "updatedAt": "2026-12-28T20:12:23.000Z"
       }
     ],
     "port-tressler": [
@@ -4803,7 +4879,7 @@
           16,
           8
         ],
-        "updatedAt": "2026-12-23T09:17:07.000Z"
+        "updatedAt": "2026-12-26T14:23:23.000Z"
       },
       {
         "commodity": "Aluminum",
@@ -4835,7 +4911,7 @@
           16,
           8
         ],
-        "updatedAt": "2026-12-27T15:45:19.000Z"
+        "updatedAt": "2026-12-28T14:36:47.000Z"
       },
       {
         "commodity": "Aphorite",
@@ -4935,8 +5011,8 @@
       {
         "commodity": "Construction Materials",
         "buy": null,
-        "sell": 12000,
-        "stockScu": 365,
+        "sell": 13000,
+        "stockScu": 275,
         "currency": "aUEC/SCU",
         "buyTerminal": null,
         "sellTerminal": "Port Tressler",
@@ -4949,7 +5025,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T15:48:43.000Z"
+        "updatedAt": "2026-12-23T14:51:51.000Z"
       },
       {
         "commodity": "Copper",
@@ -4965,7 +5041,7 @@
           16,
           8
         ],
-        "updatedAt": "2026-12-27T15:45:19.000Z"
+        "updatedAt": "2026-12-27T09:11:21.000Z"
       },
       {
         "commodity": "Degnous Root",
@@ -5018,7 +5094,7 @@
           24,
           16
         ],
-        "updatedAt": "2026-12-27T15:45:19.000Z"
+        "updatedAt": "2026-12-28T14:36:47.000Z"
       },
       {
         "commodity": "Feynmaline",
@@ -5212,7 +5288,7 @@
       },
       {
         "commodity": "Pressurized Ice",
-        "buy": 4536,
+        "buy": 3563,
         "sell": null,
         "stockScu": null,
         "currency": "aUEC/SCU",
@@ -5224,7 +5300,7 @@
           16,
           8
         ],
-        "updatedAt": "2026-12-27T15:44:36.000Z"
+        "updatedAt": "2026-12-27T09:11:21.000Z"
       },
       {
         "commodity": "Quantum Fuel",
@@ -5258,7 +5334,7 @@
           24,
           16
         ],
-        "updatedAt": "2026-12-27T15:44:36.000Z"
+        "updatedAt": "2026-12-28T14:36:34.000Z"
       },
       {
         "commodity": "Recycled Material Composite",
@@ -5294,7 +5370,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T15:44:36.000Z"
+        "updatedAt": "2026-12-27T09:11:21.000Z"
       },
       {
         "commodity": "Ship Ammunition - Size 1",
@@ -5579,7 +5655,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T15:44:36.000Z"
+        "updatedAt": "2026-12-28T14:36:34.000Z"
       },
       {
         "commodity": "Year of the Rat Envelope",
@@ -5619,7 +5695,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T09:29:26.000Z"
+        "updatedAt": "2026-12-28T07:17:05.000Z"
       },
       {
         "commodity": "Agricultural Supplies",
@@ -5638,7 +5714,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T09:29:26.000Z"
+        "updatedAt": "2026-12-28T07:17:05.000Z"
       },
       {
         "commodity": "Aluminum",
@@ -5657,7 +5733,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T09:29:15.000Z"
+        "updatedAt": "2026-12-28T07:16:53.000Z"
       },
       {
         "commodity": "Ammonia",
@@ -5676,7 +5752,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T09:30:40.000Z"
+        "updatedAt": "2026-12-28T07:19:38.000Z"
       },
       {
         "commodity": "Aphorite",
@@ -5695,7 +5771,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T09:30:19.000Z"
+        "updatedAt": "2026-12-28T07:19:13.000Z"
       },
       {
         "commodity": "Argon",
@@ -5714,7 +5790,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T09:30:40.000Z"
+        "updatedAt": "2026-12-28T07:19:38.000Z"
       },
       {
         "commodity": "Aslarite",
@@ -5738,7 +5814,7 @@
       {
         "commodity": "Astatine",
         "buy": null,
-        "sell": 3400,
+        "sell": 3500,
         "stockScu": 241,
         "currency": "aUEC/SCU",
         "buyTerminal": null,
@@ -5752,7 +5828,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T09:29:38.000Z"
+        "updatedAt": "2026-12-28T07:17:16.000Z"
       },
       {
         "commodity": "Atlasium",
@@ -5771,7 +5847,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T09:30:29.000Z"
+        "updatedAt": "2026-12-28T07:19:27.000Z"
       },
       {
         "commodity": "Audio-Visual Equipment",
@@ -5790,7 +5866,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T09:30:09.000Z"
+        "updatedAt": "2026-12-28T07:18:36.000Z"
       },
       {
         "commodity": "Beradom",
@@ -5828,12 +5904,12 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T09:29:05.000Z"
+        "updatedAt": "2026-12-28T07:16:38.000Z"
       },
       {
         "commodity": "Bexalite",
         "buy": null,
-        "sell": 28000,
+        "sell": 29000,
         "stockScu": 586,
         "currency": "aUEC/SCU",
         "buyTerminal": null,
@@ -5847,13 +5923,13 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T09:31:14.000Z"
+        "updatedAt": "2026-12-28T07:21:09.000Z"
       },
       {
         "commodity": "Bioplastic",
         "buy": null,
-        "sell": 7300,
-        "stockScu": 64,
+        "sell": 7200,
+        "stockScu": 69,
         "currency": "aUEC/SCU",
         "buyTerminal": null,
         "sellTerminal": "CBD Lorville",
@@ -5866,7 +5942,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T09:31:03.000Z"
+        "updatedAt": "2026-12-28T07:21:09.000Z"
       },
       {
         "commodity": "Borase",
@@ -5885,7 +5961,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T09:29:26.000Z"
+        "updatedAt": "2026-12-28T07:17:05.000Z"
       },
       {
         "commodity": "Carbon",
@@ -5904,7 +5980,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T09:30:51.000Z"
+        "updatedAt": "2026-12-28T07:20:03.000Z"
       },
       {
         "commodity": "Carbon-Silk",
@@ -5923,7 +5999,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T09:31:03.000Z"
+        "updatedAt": "2026-12-28T07:20:48.000Z"
       },
       {
         "commodity": "Chlorine",
@@ -5942,7 +6018,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T09:29:15.000Z"
+        "updatedAt": "2026-12-28T07:16:51.000Z"
       },
       {
         "commodity": "Cobalt",
@@ -5961,7 +6037,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T09:31:03.000Z"
+        "updatedAt": "2026-12-28T07:20:48.000Z"
       },
       {
         "commodity": "Compboard",
@@ -5980,13 +6056,13 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T09:29:38.000Z"
+        "updatedAt": "2026-12-28T07:17:27.000Z"
       },
       {
         "commodity": "Construction Materials",
         "buy": null,
         "sell": 12000,
-        "stockScu": 366,
+        "stockScu": 15,
         "currency": "aUEC/SCU",
         "buyTerminal": null,
         "sellTerminal": "CBD Lorville",
@@ -5999,7 +6075,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T09:29:38.000Z"
+        "updatedAt": "2026-12-28T07:17:27.000Z"
       },
       {
         "commodity": "Copper",
@@ -6018,7 +6094,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T09:28:54.000Z"
+        "updatedAt": "2026-12-28T07:15:33.000Z"
       },
       {
         "commodity": "Corundum",
@@ -6037,7 +6113,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T09:29:15.000Z"
+        "updatedAt": "2026-12-28T07:16:53.000Z"
       },
       {
         "commodity": "Degnous Root",
@@ -6056,7 +6132,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T09:29:59.000Z"
+        "updatedAt": "2026-12-28T07:18:36.000Z"
       },
       {
         "commodity": "Diamond",
@@ -6075,7 +6151,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T09:29:15.000Z"
+        "updatedAt": "2026-12-28T07:16:38.000Z"
       },
       {
         "commodity": "Diamond Laminate",
@@ -6094,7 +6170,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T09:31:14.000Z"
+        "updatedAt": "2026-12-28T07:21:09.000Z"
       },
       {
         "commodity": "Distilled Spirits",
@@ -6113,7 +6189,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T09:29:47.000Z"
+        "updatedAt": "2026-12-28T07:17:58.000Z"
       },
       {
         "commodity": "Dolivine",
@@ -6132,12 +6208,12 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T09:30:19.000Z"
+        "updatedAt": "2026-12-28T07:19:13.000Z"
       },
       {
         "commodity": "Dymantium",
         "buy": null,
-        "sell": 22000,
+        "sell": 23000,
         "stockScu": 20,
         "currency": "aUEC/SCU",
         "buyTerminal": null,
@@ -6151,7 +6227,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T09:29:47.000Z"
+        "updatedAt": "2026-12-28T07:17:41.000Z"
       },
       {
         "commodity": "DynaFlex",
@@ -6170,7 +6246,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T09:30:09.000Z"
+        "updatedAt": "2026-12-28T07:18:36.000Z"
       },
       {
         "commodity": "Feynmaline",
@@ -6208,7 +6284,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T09:28:54.000Z"
+        "updatedAt": "2026-12-28T07:15:33.000Z"
       },
       {
         "commodity": "Fresh Food",
@@ -6227,7 +6303,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T09:30:29.000Z"
+        "updatedAt": "2026-12-28T07:19:27.000Z"
       },
       {
         "commodity": "Funt Cryptokey (Recalled)",
@@ -6271,7 +6347,7 @@
         "commodity": "Gold",
         "buy": null,
         "sell": 30000,
-        "stockScu": 316,
+        "stockScu": 627,
         "currency": "aUEC/SCU",
         "buyTerminal": null,
         "sellTerminal": "CBD Lorville",
@@ -6284,7 +6360,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T09:29:26.000Z"
+        "updatedAt": "2026-12-28T07:17:05.000Z"
       },
       {
         "commodity": "Golden Medmon",
@@ -6303,7 +6379,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T09:31:14.000Z"
+        "updatedAt": "2026-12-28T07:21:09.000Z"
       },
       {
         "commodity": "Hadanite",
@@ -6322,7 +6398,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T09:30:19.000Z"
+        "updatedAt": "2026-12-28T07:18:56.000Z"
       },
       {
         "commodity": "Heart of the Woods",
@@ -6341,7 +6417,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T09:31:14.000Z"
+        "updatedAt": "2026-12-28T07:21:19.000Z"
       },
       {
         "commodity": "Helium",
@@ -6360,7 +6436,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T09:30:09.000Z"
+        "updatedAt": "2026-12-28T07:18:36.000Z"
       },
       {
         "commodity": "Hephaestanite",
@@ -6379,7 +6455,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T09:29:59.000Z"
+        "updatedAt": "2026-12-28T07:18:10.000Z"
       },
       {
         "commodity": "Hydrogen",
@@ -6398,7 +6474,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T09:29:05.000Z"
+        "updatedAt": "2026-12-28T07:16:38.000Z"
       },
       {
         "commodity": "Hydrogen Fuel",
@@ -6417,7 +6493,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T09:48:45.000Z"
+        "updatedAt": "2026-12-28T07:08:39.000Z"
       },
       {
         "commodity": "Icepick Cryptokey (Recalled)",
@@ -6455,7 +6531,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T09:29:05.000Z"
+        "updatedAt": "2026-12-28T07:16:38.000Z"
       },
       {
         "commodity": "Iron",
@@ -6474,7 +6550,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T09:30:19.000Z"
+        "updatedAt": "2026-12-28T07:18:56.000Z"
       },
       {
         "commodity": "Janalite",
@@ -6493,7 +6569,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T09:29:47.000Z"
+        "updatedAt": "2026-12-28T07:17:41.000Z"
       },
       {
         "commodity": "Kopion Horn",
@@ -6512,13 +6588,13 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T09:29:59.000Z"
+        "updatedAt": "2026-12-28T07:18:36.000Z"
       },
       {
         "commodity": "Laranite",
         "buy": null,
-        "sell": 8700,
-        "stockScu": 1229,
+        "sell": 8500,
+        "stockScu": 1267,
         "currency": "aUEC/SCU",
         "buyTerminal": null,
         "sellTerminal": "CBD Lorville",
@@ -6531,7 +6607,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T09:29:47.000Z"
+        "updatedAt": "2026-12-28T07:17:41.000Z"
       },
       {
         "commodity": "Luminalia Gift",
@@ -6550,7 +6626,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T09:30:09.000Z"
+        "updatedAt": "2026-12-28T07:18:56.000Z"
       },
       {
         "commodity": "Marok Gem",
@@ -6569,12 +6645,12 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T09:29:59.000Z"
+        "updatedAt": "2026-12-28T07:18:10.000Z"
       },
       {
         "commodity": "Medical Supplies",
         "buy": null,
-        "sell": 5400,
+        "sell": 5500,
         "stockScu": 455,
         "currency": "aUEC/SCU",
         "buyTerminal": null,
@@ -6588,7 +6664,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T09:29:15.000Z"
+        "updatedAt": "2026-12-28T07:16:51.000Z"
       },
       {
         "commodity": "Mercury",
@@ -6607,7 +6683,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T09:30:40.000Z"
+        "updatedAt": "2026-12-28T07:20:03.000Z"
       },
       {
         "commodity": "Methane",
@@ -6626,7 +6702,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T09:28:54.000Z"
+        "updatedAt": "2026-12-28T07:15:47.000Z"
       },
       {
         "commodity": "Nitrogen",
@@ -6645,7 +6721,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T09:29:05.000Z"
+        "updatedAt": "2026-12-28T07:16:38.000Z"
       },
       {
         "commodity": "Omnapoxy",
@@ -6664,7 +6740,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T09:30:51.000Z"
+        "updatedAt": "2026-12-28T07:20:36.000Z"
       },
       {
         "commodity": "Organics",
@@ -6721,7 +6797,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T09:30:19.000Z"
+        "updatedAt": "2026-12-28T07:19:13.000Z"
       },
       {
         "commodity": "Potassium",
@@ -6740,7 +6816,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T09:30:51.000Z"
+        "updatedAt": "2026-12-28T07:20:36.000Z"
       },
       {
         "commodity": "Pressurized Ice",
@@ -6759,7 +6835,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T09:30:29.000Z"
+        "updatedAt": "2026-12-28T07:19:13.000Z"
       },
       {
         "commodity": "Processed Food",
@@ -6778,7 +6854,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T09:29:26.000Z"
+        "updatedAt": "2026-12-28T07:17:16.000Z"
       },
       {
         "commodity": "Prota",
@@ -6835,7 +6911,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T09:48:45.000Z"
+        "updatedAt": "2026-12-28T07:08:39.000Z"
       },
       {
         "commodity": "Quartz",
@@ -6854,7 +6930,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T09:29:05.000Z"
+        "updatedAt": "2026-12-28T07:15:47.000Z"
       },
       {
         "commodity": "Ranta Dung",
@@ -6911,7 +6987,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T09:48:55.000Z"
+        "updatedAt": "2026-12-28T07:09:00.000Z"
       },
       {
         "commodity": "Revenant Tree Pollen",
@@ -6930,7 +7006,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T09:29:38.000Z"
+        "updatedAt": "2026-12-28T07:17:27.000Z"
       },
       {
         "commodity": "Riccite",
@@ -6949,7 +7025,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T09:29:59.000Z"
+        "updatedAt": "2026-12-28T07:18:10.000Z"
       },
       {
         "commodity": "Sadaryx",
@@ -6973,8 +7049,8 @@
       {
         "commodity": "Scrap",
         "buy": null,
-        "sell": 3500,
-        "stockScu": 493,
+        "sell": 3400,
+        "stockScu": 326,
         "currency": "aUEC/SCU",
         "buyTerminal": null,
         "sellTerminal": "CBD Lorville",
@@ -6987,7 +7063,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T09:30:51.000Z"
+        "updatedAt": "2026-12-28T07:20:36.000Z"
       },
       {
         "commodity": "Ship Ammunition - Size 1",
@@ -7006,7 +7082,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T09:48:21.000Z"
+        "updatedAt": "2026-12-28T07:08:18.000Z"
       },
       {
         "commodity": "Ship Ammunition - Size 2",
@@ -7025,7 +7101,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T09:48:21.000Z"
+        "updatedAt": "2026-12-28T07:08:18.000Z"
       },
       {
         "commodity": "Ship Ammunition - Size 3",
@@ -7044,7 +7120,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T09:48:21.000Z"
+        "updatedAt": "2026-12-28T07:08:18.000Z"
       },
       {
         "commodity": "Ship Ammunition - Size 4",
@@ -7063,7 +7139,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T09:48:37.000Z"
+        "updatedAt": "2026-12-28T07:08:18.000Z"
       },
       {
         "commodity": "Ship Ammunition - Size 5",
@@ -7082,7 +7158,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T09:48:37.000Z"
+        "updatedAt": "2026-12-28T07:08:18.000Z"
       },
       {
         "commodity": "Ship Ammunition - Size 6",
@@ -7101,7 +7177,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T09:48:37.000Z"
+        "updatedAt": "2026-12-28T07:08:39.000Z"
       },
       {
         "commodity": "Ship Ammunition - Size 7",
@@ -7120,7 +7196,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T09:48:37.000Z"
+        "updatedAt": "2026-12-28T07:08:39.000Z"
       },
       {
         "commodity": "Ship Decoy Countermeasures",
@@ -7139,7 +7215,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T09:48:45.000Z"
+        "updatedAt": "2026-12-28T07:08:39.000Z"
       },
       {
         "commodity": "Ship Noise Countermeasures",
@@ -7158,7 +7234,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T09:48:45.000Z"
+        "updatedAt": "2026-12-28T07:08:39.000Z"
       },
       {
         "commodity": "Silicon",
@@ -7177,7 +7253,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T09:30:29.000Z"
+        "updatedAt": "2026-12-28T07:19:27.000Z"
       },
       {
         "commodity": "Souvenirs",
@@ -7196,7 +7272,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T09:30:29.000Z"
+        "updatedAt": "2026-12-28T07:19:27.000Z"
       },
       {
         "commodity": "Steel",
@@ -7215,7 +7291,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T09:30:40.000Z"
+        "updatedAt": "2026-12-28T07:19:38.000Z"
       },
       {
         "commodity": "Stileron",
@@ -7253,7 +7329,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T09:30:51.000Z"
+        "updatedAt": "2026-12-28T07:20:36.000Z"
       },
       {
         "commodity": "Sunset Berries",
@@ -7278,7 +7354,7 @@
         "commodity": "Taranite",
         "buy": null,
         "sell": 27000,
-        "stockScu": 26,
+        "stockScu": 179,
         "currency": "aUEC/SCU",
         "buyTerminal": null,
         "sellTerminal": "CBD Lorville",
@@ -7291,7 +7367,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T09:29:38.000Z"
+        "updatedAt": "2026-12-28T07:17:27.000Z"
       },
       {
         "commodity": "Thermalfoam",
@@ -7310,7 +7386,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T09:31:03.000Z"
+        "updatedAt": "2026-12-28T07:20:48.000Z"
       },
       {
         "commodity": "Tin",
@@ -7334,7 +7410,7 @@
       {
         "commodity": "Titanium",
         "buy": null,
-        "sell": 8300,
+        "sell": 8100,
         "stockScu": 480,
         "currency": "aUEC/SCU",
         "buyTerminal": null,
@@ -7348,7 +7424,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T09:28:54.000Z"
+        "updatedAt": "2026-12-28T07:15:33.000Z"
       },
       {
         "commodity": "Tungsten",
@@ -7367,7 +7443,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T09:28:54.000Z"
+        "updatedAt": "2026-12-28T07:15:33.000Z"
       },
       {
         "commodity": "Walesko Cryptokey (Recalled)",
@@ -7405,7 +7481,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T09:48:21.000Z"
+        "updatedAt": "2026-12-28T07:15:07.000Z"
       },
       {
         "commodity": "Xa'Pyen",
@@ -7424,7 +7500,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T09:31:03.000Z"
+        "updatedAt": "2026-12-28T07:20:48.000Z"
       },
       {
         "commodity": "Year of the Rat Envelope",
@@ -7443,7 +7519,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T09:30:09.000Z"
+        "updatedAt": "2026-12-28T07:18:56.000Z"
       }
     ],
     "orison": [
@@ -7464,13 +7540,13 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T11:39:41.000Z"
+        "updatedAt": "2026-12-27T16:02:02.000Z"
       },
       {
         "commodity": "Agricultural Supplies",
         "buy": null,
         "sell": 1300,
-        "stockScu": 576,
+        "stockScu": 352,
         "currency": "aUEC/SCU",
         "buyTerminal": null,
         "sellTerminal": "TDD Orison",
@@ -7483,7 +7559,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T11:39:41.000Z"
+        "updatedAt": "2026-12-27T16:02:02.000Z"
       },
       {
         "commodity": "Aluminum",
@@ -7502,7 +7578,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T11:39:41.000Z"
+        "updatedAt": "2026-12-27T16:02:02.000Z"
       },
       {
         "commodity": "Ammonia",
@@ -7521,7 +7597,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T11:48:09.000Z"
+        "updatedAt": "2026-12-27T16:04:19.000Z"
       },
       {
         "commodity": "Aphorite",
@@ -7540,7 +7616,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T11:39:41.000Z"
+        "updatedAt": "2026-12-27T16:03:47.000Z"
       },
       {
         "commodity": "Argon",
@@ -7559,7 +7635,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T11:48:09.000Z"
+        "updatedAt": "2026-12-27T16:04:19.000Z"
       },
       {
         "commodity": "Aslarite",
@@ -7597,7 +7673,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T11:39:41.000Z"
+        "updatedAt": "2026-12-27T16:02:02.000Z"
       },
       {
         "commodity": "Atlasium",
@@ -7616,7 +7692,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T11:58:00.000Z"
+        "updatedAt": "2026-12-28T03:19:00.000Z"
       },
       {
         "commodity": "Audio-Visual Equipment",
@@ -7635,7 +7711,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T11:58:00.000Z"
+        "updatedAt": "2026-12-28T03:18:57.000Z"
       },
       {
         "commodity": "Beradom",
@@ -7654,7 +7730,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T11:58:00.000Z"
+        "updatedAt": "2026-12-28T03:19:07.000Z"
       },
       {
         "commodity": "Beryl",
@@ -7673,7 +7749,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T11:39:41.000Z"
+        "updatedAt": "2026-12-27T16:02:23.000Z"
       },
       {
         "commodity": "Bexalite",
@@ -7692,7 +7768,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T12:02:42.000Z"
+        "updatedAt": "2026-12-27T16:02:23.000Z"
       },
       {
         "commodity": "Bioplastic",
@@ -7711,7 +7787,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T11:58:00.000Z"
+        "updatedAt": "2026-12-27T16:05:09.000Z"
       },
       {
         "commodity": "Borase",
@@ -7730,7 +7806,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T11:39:41.000Z"
+        "updatedAt": "2026-12-27T16:02:23.000Z"
       },
       {
         "commodity": "Carbon",
@@ -7749,7 +7825,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T11:48:09.000Z"
+        "updatedAt": "2026-12-27T16:04:32.000Z"
       },
       {
         "commodity": "Carbon-Silk",
@@ -7768,7 +7844,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T11:58:00.000Z"
+        "updatedAt": "2026-12-27T16:05:09.000Z"
       },
       {
         "commodity": "Chlorine",
@@ -7787,7 +7863,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T11:39:41.000Z"
+        "updatedAt": "2026-12-27T16:02:23.000Z"
       },
       {
         "commodity": "Cobalt",
@@ -7806,7 +7882,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T11:58:00.000Z"
+        "updatedAt": "2026-12-27T16:05:09.000Z"
       },
       {
         "commodity": "Compboard",
@@ -7825,13 +7901,13 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T11:58:00.000Z"
+        "updatedAt": "2026-12-28T03:19:00.000Z"
       },
       {
         "commodity": "Construction Materials",
         "buy": null,
         "sell": 12000,
-        "stockScu": 285,
+        "stockScu": 138,
         "currency": "aUEC/SCU",
         "buyTerminal": null,
         "sellTerminal": "TDD Orison",
@@ -7844,7 +7920,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-22T19:26:19.000Z"
+        "updatedAt": "2026-12-27T16:04:54.000Z"
       },
       {
         "commodity": "Copper",
@@ -7863,7 +7939,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T11:39:41.000Z"
+        "updatedAt": "2026-12-27T16:02:23.000Z"
       },
       {
         "commodity": "Corundum",
@@ -7882,7 +7958,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T11:39:41.000Z"
+        "updatedAt": "2026-12-27T16:03:34.000Z"
       },
       {
         "commodity": "Degnous Root",
@@ -7901,7 +7977,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T11:58:00.000Z"
+        "updatedAt": "2026-12-28T03:19:00.000Z"
       },
       {
         "commodity": "Diamond",
@@ -7920,7 +7996,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T11:39:41.000Z"
+        "updatedAt": "2026-12-27T16:03:34.000Z"
       },
       {
         "commodity": "Diamond Laminate",
@@ -7939,7 +8015,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T11:58:00.000Z"
+        "updatedAt": "2026-12-28T03:18:57.000Z"
       },
       {
         "commodity": "Distilled Spirits",
@@ -7958,7 +8034,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T11:39:41.000Z"
+        "updatedAt": "2026-12-27T16:03:34.000Z"
       },
       {
         "commodity": "Dolivine",
@@ -7977,7 +8053,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T11:58:00.000Z"
+        "updatedAt": "2026-12-28T03:19:04.000Z"
       },
       {
         "commodity": "Dymantium",
@@ -7996,7 +8072,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T11:58:00.000Z"
+        "updatedAt": "2026-12-28T03:18:50.000Z"
       },
       {
         "commodity": "DynaFlex",
@@ -8015,7 +8091,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-22T19:26:19.000Z"
+        "updatedAt": "2026-12-27T16:04:43.000Z"
       },
       {
         "commodity": "Feynmaline",
@@ -8034,7 +8110,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T11:58:01.000Z"
+        "updatedAt": "2026-12-28T03:19:07.000Z"
       },
       {
         "commodity": "Fluorine",
@@ -8053,7 +8129,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T11:39:41.000Z"
+        "updatedAt": "2026-12-27T16:03:34.000Z"
       },
       {
         "commodity": "Fresh Food",
@@ -8072,7 +8148,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T11:58:01.000Z"
+        "updatedAt": "2026-12-28T03:18:54.000Z"
       },
       {
         "commodity": "Glacosite",
@@ -8097,7 +8173,7 @@
         "commodity": "Gold",
         "buy": null,
         "sell": 30000,
-        "stockScu": 624,
+        "stockScu": 810,
         "currency": "aUEC/SCU",
         "buyTerminal": null,
         "sellTerminal": "TDD Orison",
@@ -8110,7 +8186,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T11:39:41.000Z"
+        "updatedAt": "2026-12-27T16:03:47.000Z"
       },
       {
         "commodity": "Golden Medmon",
@@ -8129,7 +8205,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T11:58:01.000Z"
+        "updatedAt": "2026-12-28T03:18:57.000Z"
       },
       {
         "commodity": "Hadanite",
@@ -8148,7 +8224,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T11:58:01.000Z"
+        "updatedAt": "2026-12-28T03:19:04.000Z"
       },
       {
         "commodity": "Heart of the Woods",
@@ -8167,7 +8243,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T11:58:01.000Z"
+        "updatedAt": "2026-12-28T03:18:57.000Z"
       },
       {
         "commodity": "Helium",
@@ -8186,13 +8262,13 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T11:58:01.000Z"
+        "updatedAt": "2026-12-27T16:04:43.000Z"
       },
       {
         "commodity": "Hephaestanite",
         "buy": null,
         "sell": 4800,
-        "stockScu": 768,
+        "stockScu": 96,
         "currency": "aUEC/SCU",
         "buyTerminal": null,
         "sellTerminal": "TDD Orison",
@@ -8205,7 +8281,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T11:48:09.000Z"
+        "updatedAt": "2026-12-27T16:03:47.000Z"
       },
       {
         "commodity": "Hydrogen",
@@ -8224,7 +8300,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T11:48:09.000Z"
+        "updatedAt": "2026-12-27T16:03:47.000Z"
       },
       {
         "commodity": "Hydrogen Fuel",
@@ -8262,7 +8338,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T11:48:09.000Z"
+        "updatedAt": "2026-12-27T16:03:47.000Z"
       },
       {
         "commodity": "Iron",
@@ -8281,7 +8357,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T11:48:09.000Z"
+        "updatedAt": "2026-12-27T16:04:19.000Z"
       },
       {
         "commodity": "Janalite",
@@ -8300,7 +8376,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T11:58:01.000Z"
+        "updatedAt": "2026-12-28T03:19:04.000Z"
       },
       {
         "commodity": "Kopion Horn",
@@ -8319,13 +8395,13 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T11:58:01.000Z"
+        "updatedAt": "2026-12-28T03:19:04.000Z"
       },
       {
         "commodity": "Laranite",
         "buy": null,
-        "sell": 9100,
-        "stockScu": 430,
+        "sell": 8500,
+        "stockScu": 1112,
         "currency": "aUEC/SCU",
         "buyTerminal": null,
         "sellTerminal": "TDD Orison",
@@ -8338,7 +8414,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T11:48:09.000Z"
+        "updatedAt": "2026-12-27T16:03:57.000Z"
       },
       {
         "commodity": "Lindinium",
@@ -8395,13 +8471,13 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T11:58:01.000Z"
+        "updatedAt": "2026-12-28T03:19:04.000Z"
       },
       {
         "commodity": "Medical Supplies",
         "buy": null,
-        "sell": 5500,
-        "stockScu": 369,
+        "sell": 4900,
+        "stockScu": 237,
         "currency": "aUEC/SCU",
         "buyTerminal": null,
         "sellTerminal": "TDD Orison",
@@ -8414,7 +8490,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T11:48:09.000Z"
+        "updatedAt": "2026-12-27T16:03:57.000Z"
       },
       {
         "commodity": "Mercury",
@@ -8433,7 +8509,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T11:48:09.000Z"
+        "updatedAt": "2026-12-27T16:04:32.000Z"
       },
       {
         "commodity": "Methane",
@@ -8452,7 +8528,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-22T19:26:19.000Z"
+        "updatedAt": "2026-12-27T16:04:54.000Z"
       },
       {
         "commodity": "Nitrogen",
@@ -8471,7 +8547,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-22T19:26:19.000Z"
+        "updatedAt": "2026-12-27T16:04:54.000Z"
       },
       {
         "commodity": "Omnapoxy",
@@ -8490,7 +8566,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-22T19:26:19.000Z"
+        "updatedAt": "2026-12-27T16:04:54.000Z"
       },
       {
         "commodity": "Organics",
@@ -8506,7 +8582,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-22T19:23:16.000Z"
+        "updatedAt": "2026-12-27T16:01:07.000Z"
       },
       {
         "commodity": "Ouratite",
@@ -8544,7 +8620,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T11:58:01.000Z"
+        "updatedAt": "2026-12-28T03:19:07.000Z"
       },
       {
         "commodity": "Potassium",
@@ -8563,7 +8639,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T11:48:09.000Z"
+        "updatedAt": "2026-12-27T16:04:32.000Z"
       },
       {
         "commodity": "Pressurized Ice",
@@ -8582,7 +8658,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T11:58:01.000Z"
+        "updatedAt": "2026-12-27T16:04:43.000Z"
       },
       {
         "commodity": "Processed Food",
@@ -8601,7 +8677,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T11:48:09.000Z"
+        "updatedAt": "2026-12-27T16:03:57.000Z"
       },
       {
         "commodity": "Prota",
@@ -8620,13 +8696,13 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T11:58:01.000Z"
+        "updatedAt": "2026-12-28T03:18:57.000Z"
       },
       {
         "commodity": "Quantainium",
         "buy": null,
         "sell": 170000,
-        "stockScu": 13,
+        "stockScu": 12,
         "currency": "aUEC/SCU",
         "buyTerminal": null,
         "sellTerminal": "TDD Orison",
@@ -8639,7 +8715,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T11:58:01.000Z"
+        "updatedAt": "2026-12-28T03:18:54.000Z"
       },
       {
         "commodity": "Quantum Fuel",
@@ -8663,7 +8739,7 @@
       {
         "commodity": "Quartz",
         "buy": null,
-        "sell": 4400,
+        "sell": 4100,
         "stockScu": 1,
         "currency": "aUEC/SCU",
         "buyTerminal": null,
@@ -8677,7 +8753,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T11:48:09.000Z"
+        "updatedAt": "2026-12-27T16:03:57.000Z"
       },
       {
         "commodity": "Ranta Dung",
@@ -8696,13 +8772,13 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T11:58:01.000Z"
+        "updatedAt": "2026-12-28T03:18:54.000Z"
       },
       {
         "commodity": "Recycled Material Composite",
         "buy": 7587,
         "sell": 7100,
-        "stockScu": 998,
+        "stockScu": 288,
         "currency": "aUEC/SCU",
         "buyTerminal": "Orison Providence",
         "sellTerminal": "TDD Orison",
@@ -8715,7 +8791,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T11:48:09.000Z"
+        "updatedAt": "2026-12-27T16:04:19.000Z"
       },
       {
         "commodity": "Revenant Tree Pollen",
@@ -8734,7 +8810,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T11:39:41.000Z"
+        "updatedAt": "2026-12-27T16:02:02.000Z"
       },
       {
         "commodity": "Riccite",
@@ -8753,7 +8829,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T11:58:01.000Z"
+        "updatedAt": "2026-12-28T03:18:54.000Z"
       },
       {
         "commodity": "Sadaryx",
@@ -8796,8 +8872,8 @@
       {
         "commodity": "Scrap",
         "buy": null,
-        "sell": 3500,
-        "stockScu": 1205,
+        "sell": 3600,
+        "stockScu": 82,
         "currency": "aUEC/SCU",
         "buyTerminal": null,
         "sellTerminal": "TDD Orison",
@@ -8810,7 +8886,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T11:48:09.000Z"
+        "updatedAt": "2026-12-27T16:04:09.000Z"
       },
       {
         "commodity": "Ship Ammunition",
@@ -8829,7 +8905,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T11:48:09.000Z"
+        "updatedAt": "2026-12-27T16:04:32.000Z"
       },
       {
         "commodity": "Ship Ammunition - Size 1",
@@ -9019,7 +9095,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T11:58:01.000Z"
+        "updatedAt": "2026-12-27T16:04:43.000Z"
       },
       {
         "commodity": "Souvenirs",
@@ -9038,7 +9114,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T11:58:01.000Z"
+        "updatedAt": "2026-12-28T03:19:07.000Z"
       },
       {
         "commodity": "Steel",
@@ -9057,13 +9133,13 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T11:48:09.000Z"
+        "updatedAt": "2026-12-27T16:04:43.000Z"
       },
       {
         "commodity": "Stileron",
         "buy": null,
         "sell": 140000,
-        "stockScu": 2,
+        "stockScu": 8,
         "currency": "aUEC/SCU",
         "buyTerminal": null,
         "sellTerminal": "TDD Orison",
@@ -9076,7 +9152,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T11:58:01.000Z"
+        "updatedAt": "2026-12-27T16:05:09.000Z"
       },
       {
         "commodity": "Stims",
@@ -9095,7 +9171,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T11:48:09.000Z"
+        "updatedAt": "2026-12-27T16:04:09.000Z"
       },
       {
         "commodity": "Sunset Berries",
@@ -9114,7 +9190,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T11:48:09.000Z"
+        "updatedAt": "2026-12-27T16:03:57.000Z"
       },
       {
         "commodity": "Taranite",
@@ -9133,7 +9209,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T11:48:09.000Z"
+        "updatedAt": "2026-12-27T16:04:09.000Z"
       },
       {
         "commodity": "Thermalfoam",
@@ -9152,7 +9228,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T11:58:01.000Z"
+        "updatedAt": "2026-12-27T16:04:54.000Z"
       },
       {
         "commodity": "Tin",
@@ -9171,12 +9247,12 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T11:48:09.000Z"
+        "updatedAt": "2026-12-27T16:04:32.000Z"
       },
       {
         "commodity": "Titanium",
         "buy": null,
-        "sell": 8100,
+        "sell": 8300,
         "stockScu": 3961,
         "currency": "aUEC/SCU",
         "buyTerminal": null,
@@ -9190,7 +9266,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-22T11:40:20.000Z"
+        "updatedAt": "2026-12-27T16:04:09.000Z"
       },
       {
         "commodity": "Torite",
@@ -9228,7 +9304,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T11:48:09.000Z"
+        "updatedAt": "2026-12-27T16:04:09.000Z"
       },
       {
         "commodity": "Waste",
@@ -9247,7 +9323,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T11:48:09.000Z"
+        "updatedAt": "2026-12-27T16:04:19.000Z"
       },
       {
         "commodity": "Xa'Pyen",
@@ -9266,7 +9342,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T11:58:01.000Z"
+        "updatedAt": "2026-12-27T16:05:09.000Z"
       },
       {
         "commodity": "Year of the Rat Envelope",
@@ -9292,8 +9368,8 @@
       {
         "commodity": "Aluminum",
         "buy": null,
-        "sell": 3800,
-        "stockScu": 1228,
+        "sell": 3500,
+        "stockScu": 684,
         "currency": "aUEC/SCU",
         "buyTerminal": null,
         "sellTerminal": "Everus Harbor",
@@ -9303,7 +9379,7 @@
           16,
           8
         ],
-        "updatedAt": "2026-12-26T09:21:15.000Z"
+        "updatedAt": "2026-12-27T19:32:19.000Z"
       },
       {
         "commodity": "Ammonia",
@@ -9322,7 +9398,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-26T09:21:15.000Z"
+        "updatedAt": "2026-12-27T19:32:19.000Z"
       },
       {
         "commodity": "Aphorite",
@@ -9341,7 +9417,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T12:18:06.000Z"
+        "updatedAt": "2026-12-27T19:32:12.000Z"
       },
       {
         "commodity": "Argon",
@@ -9360,7 +9436,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-26T20:37:49.000Z"
+        "updatedAt": "2026-12-27T19:32:25.000Z"
       },
       {
         "commodity": "Audio-Visual Equipment",
@@ -9379,7 +9455,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T12:18:54.000Z"
+        "updatedAt": "2026-12-27T19:32:12.000Z"
       },
       {
         "commodity": "Beradom",
@@ -9398,7 +9474,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-25T06:53:11.000Z"
+        "updatedAt": "2026-12-27T19:32:32.000Z"
       },
       {
         "commodity": "Carbon",
@@ -9419,8 +9495,8 @@
       {
         "commodity": "Construction Materials",
         "buy": null,
-        "sell": 13000,
-        "stockScu": 993,
+        "sell": 12000,
+        "stockScu": 975,
         "currency": "aUEC/SCU",
         "buyTerminal": null,
         "sellTerminal": "Everus Harbor",
@@ -9433,13 +9509,13 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T12:19:41.000Z"
+        "updatedAt": "2026-12-27T19:32:19.000Z"
       },
       {
         "commodity": "Corundum",
         "buy": null,
         "sell": 4100,
-        "stockScu": 475,
+        "stockScu": 2035,
         "currency": "aUEC/SCU",
         "buyTerminal": null,
         "sellTerminal": "Everus Harbor",
@@ -9452,7 +9528,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-26T09:22:02.000Z"
+        "updatedAt": "2026-12-27T19:32:19.000Z"
       },
       {
         "commodity": "Dolivine",
@@ -9471,7 +9547,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T12:18:06.000Z"
+        "updatedAt": "2026-12-27T19:31:30.000Z"
       },
       {
         "commodity": "Feynmaline",
@@ -9490,7 +9566,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-25T06:53:04.000Z"
+        "updatedAt": "2026-12-27T19:32:32.000Z"
       },
       {
         "commodity": "Fluorine",
@@ -9509,7 +9585,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-26T20:37:49.000Z"
+        "updatedAt": "2026-12-27T19:32:25.000Z"
       },
       {
         "commodity": "Glacosite",
@@ -9528,7 +9604,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-25T06:53:11.000Z"
+        "updatedAt": "2026-12-27T19:32:32.000Z"
       },
       {
         "commodity": "Hadanite",
@@ -9547,12 +9623,12 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T12:18:54.000Z"
+        "updatedAt": "2026-12-27T19:32:12.000Z"
       },
       {
         "commodity": "Hephaestanite",
         "buy": null,
-        "sell": 4600,
+        "sell": 4500,
         "stockScu": 262,
         "currency": "aUEC/SCU",
         "buyTerminal": null,
@@ -9566,12 +9642,12 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T12:19:41.000Z"
+        "updatedAt": "2026-12-27T19:32:19.000Z"
       },
       {
         "commodity": "Hydrogen",
         "buy": null,
-        "sell": 1100,
+        "sell": 1000,
         "stockScu": 22670,
         "currency": "aUEC/SCU",
         "buyTerminal": null,
@@ -9585,7 +9661,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T12:17:35.000Z"
+        "updatedAt": "2026-12-27T19:31:30.000Z"
       },
       {
         "commodity": "Hydrogen Fuel",
@@ -9620,7 +9696,7 @@
           16,
           8
         ],
-        "updatedAt": "2026-12-27T12:14:48.000Z"
+        "updatedAt": "2026-12-27T18:17:53.000Z"
       },
       {
         "commodity": "Luminalia Gift",
@@ -9639,7 +9715,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-26T20:37:49.000Z"
+        "updatedAt": "2026-12-27T19:32:25.000Z"
       },
       {
         "commodity": "Mercury",
@@ -9658,7 +9734,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-26T20:37:49.000Z"
+        "updatedAt": "2026-12-27T19:32:25.000Z"
       },
       {
         "commodity": "Party Favors",
@@ -9677,7 +9753,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T12:19:41.000Z"
+        "updatedAt": "2026-12-27T19:32:12.000Z"
       },
       {
         "commodity": "Processed Food",
@@ -9696,7 +9772,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T12:17:35.000Z"
+        "updatedAt": "2026-12-27T19:31:30.000Z"
       },
       {
         "commodity": "Quantum Fuel",
@@ -9751,18 +9827,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T12:14:48.000Z"
-      },
-      {
-        "commodity": "Ship Ammunition",
-        "buy": 5,
-        "sell": null,
-        "stockScu": null,
-        "currency": "aUEC/SCU",
-        "buyTerminal": "Everus Harbor",
-        "sellTerminal": null,
-        "containerSizes": [],
-        "updatedAt": "2026-12-15T16:26:29.000Z"
+        "updatedAt": "2026-12-27T18:17:53.000Z"
       },
       {
         "commodity": "Ship Ammunition - Size 1",
@@ -9952,7 +10017,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T12:19:41.000Z"
+        "updatedAt": "2026-12-27T19:32:12.000Z"
       },
       {
         "commodity": "Steel",
@@ -9971,12 +10036,12 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T12:14:48.000Z"
+        "updatedAt": "2026-12-27T18:17:53.000Z"
       },
       {
         "commodity": "Stims",
         "buy": null,
-        "sell": 5400,
+        "sell": 5700,
         "stockScu": 210,
         "currency": "aUEC/SCU",
         "buyTerminal": null,
@@ -9990,7 +10055,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T12:18:06.000Z"
+        "updatedAt": "2026-12-27T19:31:30.000Z"
       },
       {
         "commodity": "Titanium",
@@ -10006,7 +10071,7 @@
           16,
           8
         ],
-        "updatedAt": "2026-12-27T12:14:48.000Z"
+        "updatedAt": "2026-12-27T18:17:53.000Z"
       },
       {
         "commodity": "Waste",
@@ -10025,7 +10090,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T12:17:35.000Z"
+        "updatedAt": "2026-12-27T19:31:30.000Z"
       },
       {
         "commodity": "Year of the Rat Envelope",
@@ -10044,15 +10109,15 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-26T20:37:49.000Z"
+        "updatedAt": "2026-12-27T19:32:25.000Z"
       }
     ],
     "pyro-gateway-stanton": [
       {
         "commodity": "Agricultural Supplies",
         "buy": null,
-        "sell": 1300,
-        "stockScu": 168,
+        "sell": 1500,
+        "stockScu": 1797,
         "currency": "aUEC/SCU",
         "buyTerminal": null,
         "sellTerminal": "Pyro Gateway (Stanton)",
@@ -10065,7 +10130,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T13:59:24.000Z"
+        "updatedAt": "2026-12-28T06:27:05.000Z"
       },
       {
         "commodity": "Aluminum",
@@ -10081,7 +10146,7 @@
           16,
           8
         ],
-        "updatedAt": "2026-12-27T13:59:17.000Z"
+        "updatedAt": "2026-12-28T06:24:50.000Z"
       },
       {
         "commodity": "Argon",
@@ -10097,12 +10162,12 @@
           16,
           8
         ],
-        "updatedAt": "2026-12-27T13:59:17.000Z"
+        "updatedAt": "2026-12-28T06:24:50.000Z"
       },
       {
         "commodity": "Astatine",
         "buy": null,
-        "sell": 3600,
+        "sell": 3700,
         "stockScu": 1440,
         "currency": "aUEC/SCU",
         "buyTerminal": null,
@@ -10116,7 +10181,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T13:59:24.000Z"
+        "updatedAt": "2026-12-28T06:27:05.000Z"
       },
       {
         "commodity": "Carbon",
@@ -10135,7 +10200,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T13:59:39.000Z"
+        "updatedAt": "2026-12-28T10:23:44.000Z"
       },
       {
         "commodity": "Chlorine",
@@ -10154,13 +10219,13 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T13:59:24.000Z"
+        "updatedAt": "2026-12-28T06:27:05.000Z"
       },
       {
         "commodity": "Construction Materials",
         "buy": null,
-        "sell": 11000,
-        "stockScu": 634,
+        "sell": 12000,
+        "stockScu": 866,
         "currency": "aUEC/SCU",
         "buyTerminal": null,
         "sellTerminal": "Pyro Gateway (Stanton)",
@@ -10173,7 +10238,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T13:59:35.000Z"
+        "updatedAt": "2026-12-28T10:23:39.000Z"
       },
       {
         "commodity": "Copper",
@@ -10192,13 +10257,13 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T13:59:29.000Z"
+        "updatedAt": "2026-12-28T10:23:34.000Z"
       },
       {
         "commodity": "Distilled Spirits",
         "buy": null,
         "sell": 1800,
-        "stockScu": 582,
+        "stockScu": 2657,
         "currency": "aUEC/SCU",
         "buyTerminal": null,
         "sellTerminal": "Pyro Gateway (Stanton)",
@@ -10211,13 +10276,13 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T13:59:24.000Z"
+        "updatedAt": "2026-12-28T06:27:05.000Z"
       },
       {
         "commodity": "Fluorine",
         "buy": null,
         "sell": 1300,
-        "stockScu": 451,
+        "stockScu": 307,
         "currency": "aUEC/SCU",
         "buyTerminal": null,
         "sellTerminal": "Pyro Gateway (Stanton)",
@@ -10230,7 +10295,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T13:59:35.000Z"
+        "updatedAt": "2026-12-28T10:23:39.000Z"
       },
       {
         "commodity": "Hephaestanite",
@@ -10247,7 +10312,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T13:59:17.000Z"
+        "updatedAt": "2026-12-28T06:24:50.000Z"
       },
       {
         "commodity": "Human Food Bars",
@@ -10266,7 +10331,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T13:59:24.000Z"
+        "updatedAt": "2026-12-28T06:27:05.000Z"
       },
       {
         "commodity": "Hydrogen",
@@ -10285,7 +10350,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T13:59:29.000Z"
+        "updatedAt": "2026-12-28T10:23:34.000Z"
       },
       {
         "commodity": "Hydrogen Fuel",
@@ -10320,7 +10385,7 @@
           16,
           8
         ],
-        "updatedAt": "2026-12-27T13:59:17.000Z"
+        "updatedAt": "2026-12-28T06:24:50.000Z"
       },
       {
         "commodity": "Luminalia Gift",
@@ -10339,12 +10404,12 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T13:59:29.000Z"
+        "updatedAt": "2026-12-28T10:23:34.000Z"
       },
       {
         "commodity": "Medical Supplies",
         "buy": null,
-        "sell": 4500,
+        "sell": 5200,
         "stockScu": 61,
         "currency": "aUEC/SCU",
         "buyTerminal": null,
@@ -10358,7 +10423,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T13:59:29.000Z"
+        "updatedAt": "2026-12-28T10:23:34.000Z"
       },
       {
         "commodity": "Potassium",
@@ -10377,7 +10442,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T13:59:39.000Z"
+        "updatedAt": "2026-12-28T10:23:44.000Z"
       },
       {
         "commodity": "Processed Food",
@@ -10396,7 +10461,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T13:59:35.000Z"
+        "updatedAt": "2026-12-27T17:28:13.000Z"
       },
       {
         "commodity": "Quantum Fuel",
@@ -10420,8 +10485,8 @@
       {
         "commodity": "Quartz",
         "buy": null,
-        "sell": 5000,
-        "stockScu": 317,
+        "sell": 5500,
+        "stockScu": 2110,
         "currency": "aUEC/SCU",
         "buyTerminal": null,
         "sellTerminal": "Pyro Gateway (Stanton)",
@@ -10434,7 +10499,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T13:59:39.000Z"
+        "updatedAt": "2026-12-23T11:21:29.000Z"
       },
       {
         "commodity": "Recycled Material Composite",
@@ -10458,8 +10523,8 @@
       {
         "commodity": "Scrap",
         "buy": null,
-        "sell": 3300,
-        "stockScu": 1828,
+        "sell": 3500,
+        "stockScu": 1324,
         "currency": "aUEC/SCU",
         "buyTerminal": null,
         "sellTerminal": "Pyro Gateway (Stanton)",
@@ -10472,7 +10537,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T13:59:35.000Z"
+        "updatedAt": "2026-12-28T10:23:39.000Z"
       },
       {
         "commodity": "Ship Ammunition - Size 1",
@@ -10491,7 +10556,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-23T17:31:33.000Z"
+        "updatedAt": "2026-12-28T10:23:17.000Z"
       },
       {
         "commodity": "Ship Ammunition - Size 2",
@@ -10510,7 +10575,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T06:37:59.000Z"
+        "updatedAt": "2026-12-28T10:23:17.000Z"
       },
       {
         "commodity": "Ship Ammunition - Size 3",
@@ -10529,7 +10594,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T06:37:59.000Z"
+        "updatedAt": "2026-12-28T10:23:17.000Z"
       },
       {
         "commodity": "Ship Ammunition - Size 4",
@@ -10548,7 +10613,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-23T17:30:30.000Z"
+        "updatedAt": "2026-12-28T10:23:17.000Z"
       },
       {
         "commodity": "Ship Ammunition - Size 5",
@@ -10662,7 +10727,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T13:59:35.000Z"
+        "updatedAt": "2026-12-28T10:23:39.000Z"
       },
       {
         "commodity": "Tungsten",
@@ -10681,7 +10746,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T13:59:39.000Z"
+        "updatedAt": "2026-12-28T10:23:44.000Z"
       },
       {
         "commodity": "Year of the Rat Envelope",
@@ -10700,7 +10765,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T13:59:29.000Z"
+        "updatedAt": "2026-12-28T10:23:34.000Z"
       }
     ],
     "grim-hex": [
@@ -10721,7 +10786,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-19T23:33:46.000Z"
+        "updatedAt": "2026-12-28T12:49:35.000Z"
       },
       {
         "commodity": "Agricultural Supplies",
@@ -10740,7 +10805,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-19T23:33:14.000Z"
+        "updatedAt": "2026-12-28T12:48:28.000Z"
       },
       {
         "commodity": "Altruciatoxin",
@@ -10759,7 +10824,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-25T12:08:52.000Z"
+        "updatedAt": "2026-12-28T12:48:07.000Z"
       },
       {
         "commodity": "Aluminum",
@@ -10778,7 +10843,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-19T23:33:34.000Z"
+        "updatedAt": "2026-12-28T12:49:11.000Z"
       },
       {
         "commodity": "Amioshi Plague",
@@ -10797,7 +10862,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-19T23:33:40.000Z"
+        "updatedAt": "2026-12-28T12:49:35.000Z"
       },
       {
         "commodity": "Ammonia",
@@ -10816,7 +10881,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-19T23:33:59.000Z"
+        "updatedAt": "2026-12-28T12:49:58.000Z"
       },
       {
         "commodity": "Aphorite",
@@ -10835,7 +10900,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-19T23:33:14.000Z"
+        "updatedAt": "2026-12-28T12:48:40.000Z"
       },
       {
         "commodity": "Argon",
@@ -10854,7 +10919,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-19T23:33:59.000Z"
+        "updatedAt": "2026-12-28T12:49:58.000Z"
       },
       {
         "commodity": "Aslarite",
@@ -10873,7 +10938,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-19T23:35:16.000Z"
+        "updatedAt": "2026-12-28T12:51:29.000Z"
       },
       {
         "commodity": "Astatine",
@@ -10892,7 +10957,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-25T12:08:52.000Z"
+        "updatedAt": "2026-12-28T12:48:07.000Z"
       },
       {
         "commodity": "Atlasium",
@@ -10911,7 +10976,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-19T23:33:40.000Z"
+        "updatedAt": "2026-12-28T12:49:23.000Z"
       },
       {
         "commodity": "Audio-Visual Equipment",
@@ -10930,7 +10995,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-19T23:33:28.000Z"
+        "updatedAt": "2026-12-28T12:49:11.000Z"
       },
       {
         "commodity": "Beryl",
@@ -10949,7 +11014,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-19T23:34:58.000Z"
+        "updatedAt": "2026-12-28T12:51:02.000Z"
       },
       {
         "commodity": "Bexalite",
@@ -10968,7 +11033,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-19T23:34:31.000Z"
+        "updatedAt": "2026-12-28T12:50:30.000Z"
       },
       {
         "commodity": "Bioplastic",
@@ -10987,7 +11052,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-19T23:34:31.000Z"
+        "updatedAt": "2026-12-28T12:50:30.000Z"
       },
       {
         "commodity": "Borase",
@@ -11006,7 +11071,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-19T23:33:28.000Z"
+        "updatedAt": "2026-12-28T12:48:52.000Z"
       },
       {
         "commodity": "Carbon",
@@ -11025,7 +11090,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-19T23:33:59.000Z"
+        "updatedAt": "2026-12-28T12:50:09.000Z"
       },
       {
         "commodity": "Carbon-Silk",
@@ -11044,7 +11109,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-19T23:34:31.000Z"
+        "updatedAt": "2026-12-28T12:50:41.000Z"
       },
       {
         "commodity": "Chlorine",
@@ -11063,7 +11128,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-25T12:08:52.000Z"
+        "updatedAt": "2026-12-28T12:48:07.000Z"
       },
       {
         "commodity": "Cobalt",
@@ -11082,7 +11147,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-19T23:34:46.000Z"
+        "updatedAt": "2026-12-28T12:50:41.000Z"
       },
       {
         "commodity": "Compboard",
@@ -11101,7 +11166,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-19T23:33:14.000Z"
+        "updatedAt": "2026-12-28T12:48:40.000Z"
       },
       {
         "commodity": "Construction Materials",
@@ -11120,7 +11185,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-19T23:33:28.000Z"
+        "updatedAt": "2026-12-28T12:49:11.000Z"
       },
       {
         "commodity": "Copper",
@@ -11139,7 +11204,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-19T23:33:40.000Z"
+        "updatedAt": "2026-12-28T12:49:23.000Z"
       },
       {
         "commodity": "Corundum",
@@ -11158,7 +11223,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-19T23:34:09.000Z"
+        "updatedAt": "2026-12-28T12:50:20.000Z"
       },
       {
         "commodity": "DCSR2",
@@ -11177,7 +11242,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-19T23:34:31.000Z"
+        "updatedAt": "2026-12-28T12:50:30.000Z"
       },
       {
         "commodity": "Degnous Root",
@@ -11196,7 +11261,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-19T23:34:58.000Z"
+        "updatedAt": "2026-12-28T12:51:02.000Z"
       },
       {
         "commodity": "Diamond",
@@ -11215,7 +11280,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-19T23:33:59.000Z"
+        "updatedAt": "2026-12-28T12:49:58.000Z"
       },
       {
         "commodity": "Diamond Laminate",
@@ -11234,7 +11299,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-19T23:34:58.000Z"
+        "updatedAt": "2026-12-28T12:51:02.000Z"
       },
       {
         "commodity": "Distilled Spirits",
@@ -11253,7 +11318,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-25T12:08:52.000Z"
+        "updatedAt": "2026-12-28T12:48:07.000Z"
       },
       {
         "commodity": "Dolivine",
@@ -11272,7 +11337,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-19T23:33:14.000Z"
+        "updatedAt": "2026-12-28T12:48:40.000Z"
       },
       {
         "commodity": "Dymantium",
@@ -11291,7 +11356,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-19T23:34:46.000Z"
+        "updatedAt": "2026-12-28T12:50:41.000Z"
       },
       {
         "commodity": "DynaFlex",
@@ -11310,7 +11375,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-19T23:34:15.000Z"
+        "updatedAt": "2026-12-28T12:50:20.000Z"
       },
       {
         "commodity": "E'tam",
@@ -11329,7 +11394,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-22T15:11:38.000Z"
+        "updatedAt": "2026-12-28T12:48:28.000Z"
       },
       {
         "commodity": "Fluorine",
@@ -11348,7 +11413,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-22T15:11:30.000Z"
+        "updatedAt": "2026-12-28T12:48:07.000Z"
       },
       {
         "commodity": "Fresh Food",
@@ -11367,7 +11432,26 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-19T23:34:46.000Z"
+        "updatedAt": "2026-12-28T12:50:41.000Z"
+      },
+      {
+        "commodity": "Funt Cryptokey (Recalled)",
+        "buy": null,
+        "sell": 190000,
+        "stockScu": null,
+        "currency": "aUEC/SCU",
+        "buyTerminal": null,
+        "sellTerminal": "GrimHEX",
+        "containerSizes": [
+          32,
+          24,
+          16,
+          8,
+          4,
+          2,
+          1
+        ],
+        "updatedAt": "2026-12-28T12:51:50.000Z"
       },
       {
         "commodity": "Gasping Weevil Eggs",
@@ -11386,7 +11470,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-19T23:33:52.000Z"
+        "updatedAt": "2026-12-28T12:49:46.000Z"
       },
       {
         "commodity": "Gold",
@@ -11405,7 +11489,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-19T23:33:34.000Z"
+        "updatedAt": "2026-12-28T12:49:11.000Z"
       },
       {
         "commodity": "Golden Medmon",
@@ -11424,7 +11508,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-19T23:33:52.000Z"
+        "updatedAt": "2026-12-28T12:49:46.000Z"
       },
       {
         "commodity": "Hadanite",
@@ -11443,7 +11527,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-19T23:33:21.000Z"
+        "updatedAt": "2026-12-28T12:48:52.000Z"
       },
       {
         "commodity": "Heart of the Woods",
@@ -11462,7 +11546,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-11T08:19:04.000Z"
+        "updatedAt": "2026-12-28T12:51:14.000Z"
       },
       {
         "commodity": "Helium",
@@ -11481,7 +11565,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-19T23:33:21.000Z"
+        "updatedAt": "2026-12-28T12:48:52.000Z"
       },
       {
         "commodity": "Hephaestanite",
@@ -11500,7 +11584,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-19T23:33:34.000Z"
+        "updatedAt": "2026-12-28T12:49:11.000Z"
       },
       {
         "commodity": "Human Food Bars",
@@ -11516,7 +11600,7 @@
           16,
           8
         ],
-        "updatedAt": "2026-12-25T12:08:52.000Z"
+        "updatedAt": "2026-12-28T12:47:32.000Z"
       },
       {
         "commodity": "Hydrogen",
@@ -11535,7 +11619,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-22T15:11:30.000Z"
+        "updatedAt": "2026-12-28T12:48:17.000Z"
       },
       {
         "commodity": "Hydrogen Fuel",
@@ -11554,7 +11638,26 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-25T12:08:52.000Z"
+        "updatedAt": "2026-12-28T12:47:57.000Z"
+      },
+      {
+        "commodity": "Icepick Cryptokey (Recalled)",
+        "buy": null,
+        "sell": 210000,
+        "stockScu": null,
+        "currency": "aUEC/SCU",
+        "buyTerminal": null,
+        "sellTerminal": "GrimHEX",
+        "containerSizes": [
+          32,
+          24,
+          16,
+          8,
+          4,
+          2,
+          1
+        ],
+        "updatedAt": "2026-12-28T12:51:50.000Z"
       },
       {
         "commodity": "Iodine",
@@ -11573,7 +11676,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-22T15:11:30.000Z"
+        "updatedAt": "2026-12-28T12:48:17.000Z"
       },
       {
         "commodity": "Iron",
@@ -11592,7 +11695,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-19T23:33:46.000Z"
+        "updatedAt": "2026-12-28T12:49:35.000Z"
       },
       {
         "commodity": "Janalite",
@@ -11611,7 +11714,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-19T23:33:46.000Z"
+        "updatedAt": "2026-12-28T12:49:46.000Z"
       },
       {
         "commodity": "Kopion Horn",
@@ -11630,7 +11733,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-19T23:35:11.000Z"
+        "updatedAt": "2026-12-28T12:51:14.000Z"
       },
       {
         "commodity": "Laranite",
@@ -11649,7 +11752,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-19T23:34:58.000Z"
+        "updatedAt": "2026-12-28T12:51:02.000Z"
       },
       {
         "commodity": "Luminalia Gift",
@@ -11668,7 +11771,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-19T23:33:21.000Z"
+        "updatedAt": "2026-12-28T12:48:40.000Z"
       },
       {
         "commodity": "Marok Gem",
@@ -11687,7 +11790,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-19T23:35:11.000Z"
+        "updatedAt": "2026-12-28T12:51:14.000Z"
       },
       {
         "commodity": "Maze",
@@ -11706,7 +11809,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-19T23:33:34.000Z"
+        "updatedAt": "2026-12-28T12:49:23.000Z"
       },
       {
         "commodity": "Medical Supplies",
@@ -11725,7 +11828,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-19T23:34:52.000Z"
+        "updatedAt": "2026-12-28T12:51:02.000Z"
       },
       {
         "commodity": "Mercury",
@@ -11744,7 +11847,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-19T23:34:09.000Z"
+        "updatedAt": "2026-12-28T12:50:09.000Z"
       },
       {
         "commodity": "Methane",
@@ -11763,7 +11866,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-19T23:34:52.000Z"
+        "updatedAt": "2026-12-28T12:50:51.000Z"
       },
       {
         "commodity": "Neon",
@@ -11782,7 +11885,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-19T23:33:03.000Z"
+        "updatedAt": "2026-12-28T12:48:28.000Z"
       },
       {
         "commodity": "Nitrogen",
@@ -11801,7 +11904,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-19T23:34:52.000Z"
+        "updatedAt": "2026-12-28T12:50:51.000Z"
       },
       {
         "commodity": "Omnapoxy",
@@ -11820,7 +11923,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-19T23:34:52.000Z"
+        "updatedAt": "2026-12-28T12:50:51.000Z"
       },
       {
         "commodity": "Ouratite",
@@ -11839,7 +11942,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-19T23:35:16.000Z"
+        "updatedAt": "2026-12-28T12:51:29.000Z"
       },
       {
         "commodity": "Partillium",
@@ -11858,13 +11961,13 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-19T23:33:59.000Z"
+        "updatedAt": "2026-12-28T12:49:58.000Z"
       },
       {
         "commodity": "Party Favors",
         "buy": null,
         "sell": 3800,
-        "stockScu": 118,
+        "stockScu": 126,
         "currency": "aUEC/SCU",
         "buyTerminal": null,
         "sellTerminal": "GrimHEX",
@@ -11877,7 +11980,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-19T23:33:34.000Z"
+        "updatedAt": "2026-12-28T12:49:23.000Z"
       },
       {
         "commodity": "Potassium",
@@ -11896,7 +11999,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-19T23:34:09.000Z"
+        "updatedAt": "2026-12-28T12:50:09.000Z"
       },
       {
         "commodity": "Pressurized Ice",
@@ -11915,7 +12018,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-19T23:34:15.000Z"
+        "updatedAt": "2026-12-28T12:50:20.000Z"
       },
       {
         "commodity": "Processed Food",
@@ -11934,7 +12037,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-22T15:11:30.000Z"
+        "updatedAt": "2026-12-28T12:48:17.000Z"
       },
       {
         "commodity": "Prota",
@@ -11953,7 +12056,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-19T23:33:52.000Z"
+        "updatedAt": "2026-12-28T12:49:46.000Z"
       },
       {
         "commodity": "Quantainium",
@@ -11972,7 +12075,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-19T23:33:28.000Z"
+        "updatedAt": "2026-12-28T12:48:52.000Z"
       },
       {
         "commodity": "Quantum Fuel",
@@ -11991,7 +12094,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-25T12:08:52.000Z"
+        "updatedAt": "2026-12-28T12:47:57.000Z"
       },
       {
         "commodity": "Quartz",
@@ -12010,7 +12113,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-19T23:34:15.000Z"
+        "updatedAt": "2026-12-28T12:50:20.000Z"
       },
       {
         "commodity": "Ranta Dung",
@@ -12029,13 +12132,32 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-11T08:19:04.000Z"
+        "updatedAt": "2026-12-28T12:51:14.000Z"
+      },
+      {
+        "commodity": "Re-Authorizer Cryptokey (Recalled)",
+        "buy": null,
+        "sell": 150000,
+        "stockScu": null,
+        "currency": "aUEC/SCU",
+        "buyTerminal": null,
+        "sellTerminal": "GrimHEX",
+        "containerSizes": [
+          32,
+          24,
+          16,
+          8,
+          4,
+          2,
+          1
+        ],
+        "updatedAt": "2026-12-28T12:51:29.000Z"
       },
       {
         "commodity": "Recycled Material Composite",
         "buy": 10710,
         "sell": 7200,
-        "stockScu": 50,
+        "stockScu": 159,
         "currency": "aUEC/SCU",
         "buyTerminal": "Dumper's GrimHEX",
         "sellTerminal": "GrimHEX",
@@ -12048,7 +12170,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-19T23:33:40.000Z"
+        "updatedAt": "2026-12-28T12:49:23.000Z"
       },
       {
         "commodity": "Revenant Tree Pollen",
@@ -12067,7 +12189,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-19T23:34:09.000Z"
+        "updatedAt": "2026-12-28T12:50:09.000Z"
       },
       {
         "commodity": "Riccite",
@@ -12086,7 +12208,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-19T23:34:46.000Z"
+        "updatedAt": "2026-12-28T12:50:41.000Z"
       },
       {
         "commodity": "Scrap",
@@ -12105,7 +12227,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-22T15:11:38.000Z"
+        "updatedAt": "2026-12-28T12:48:17.000Z"
       },
       {
         "commodity": "Ship Ammunition",
@@ -12124,7 +12246,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-11T08:18:06.000Z"
+        "updatedAt": "2026-12-28T12:50:09.000Z"
       },
       {
         "commodity": "Ship Ammunition - Size 1",
@@ -12143,7 +12265,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-25T12:08:52.000Z"
+        "updatedAt": "2026-12-28T12:47:32.000Z"
       },
       {
         "commodity": "Ship Ammunition - Size 2",
@@ -12162,7 +12284,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-25T12:08:52.000Z"
+        "updatedAt": "2026-12-28T12:47:32.000Z"
       },
       {
         "commodity": "Ship Ammunition - Size 3",
@@ -12181,7 +12303,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-25T12:08:52.000Z"
+        "updatedAt": "2026-12-28T12:47:32.000Z"
       },
       {
         "commodity": "Ship Ammunition - Size 4",
@@ -12200,7 +12322,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-25T12:08:52.000Z"
+        "updatedAt": "2026-12-28T12:47:45.000Z"
       },
       {
         "commodity": "Ship Ammunition - Size 5",
@@ -12219,7 +12341,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-25T12:08:52.000Z"
+        "updatedAt": "2026-12-28T12:47:45.000Z"
       },
       {
         "commodity": "Ship Ammunition - Size 6",
@@ -12238,7 +12360,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-25T12:08:52.000Z"
+        "updatedAt": "2026-12-28T12:47:45.000Z"
       },
       {
         "commodity": "Ship Ammunition - Size 7",
@@ -12257,7 +12379,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-25T12:08:52.000Z"
+        "updatedAt": "2026-12-28T12:47:45.000Z"
       },
       {
         "commodity": "Ship Decoy Countermeasures",
@@ -12276,7 +12398,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-25T12:08:52.000Z"
+        "updatedAt": "2026-12-28T12:47:57.000Z"
       },
       {
         "commodity": "Ship Noise Countermeasures",
@@ -12295,7 +12417,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-25T12:08:52.000Z"
+        "updatedAt": "2026-12-28T12:47:57.000Z"
       },
       {
         "commodity": "Silicon",
@@ -12314,7 +12436,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-19T23:34:15.000Z"
+        "updatedAt": "2026-12-28T12:50:20.000Z"
       },
       {
         "commodity": "SLAM",
@@ -12333,7 +12455,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-19T23:33:52.000Z"
+        "updatedAt": "2026-12-28T12:49:58.000Z"
       },
       {
         "commodity": "Souvenirs",
@@ -12352,7 +12474,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-19T23:35:11.000Z"
+        "updatedAt": "2026-12-28T12:51:29.000Z"
       },
       {
         "commodity": "Steel",
@@ -12371,7 +12493,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-19T23:34:15.000Z"
+        "updatedAt": "2026-12-28T12:50:30.000Z"
       },
       {
         "commodity": "Stileron",
@@ -12390,7 +12512,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-19T23:35:11.000Z"
+        "updatedAt": "2026-12-28T12:51:14.000Z"
       },
       {
         "commodity": "Stims",
@@ -12409,7 +12531,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-22T15:11:38.000Z"
+        "updatedAt": "2026-12-28T12:48:17.000Z"
       },
       {
         "commodity": "Sunset Berries",
@@ -12428,7 +12550,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-19T23:33:21.000Z"
+        "updatedAt": "2026-12-28T12:48:52.000Z"
       },
       {
         "commodity": "Taranite",
@@ -12447,7 +12569,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-19T23:33:40.000Z"
+        "updatedAt": "2026-12-28T12:49:35.000Z"
       },
       {
         "commodity": "Thermalfoam",
@@ -12466,7 +12588,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-19T23:34:52.000Z"
+        "updatedAt": "2026-12-28T12:50:51.000Z"
       },
       {
         "commodity": "Tin",
@@ -12485,7 +12607,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-19T23:33:52.000Z"
+        "updatedAt": "2026-12-28T12:49:46.000Z"
       },
       {
         "commodity": "Titanium",
@@ -12504,7 +12626,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-19T23:34:31.000Z"
+        "updatedAt": "2026-12-28T12:50:30.000Z"
       },
       {
         "commodity": "Tritium",
@@ -12523,7 +12645,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-19T23:35:11.000Z"
+        "updatedAt": "2026-12-28T12:51:29.000Z"
       },
       {
         "commodity": "Tungsten",
@@ -12542,7 +12664,26 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-19T23:33:46.000Z"
+        "updatedAt": "2026-12-28T12:49:35.000Z"
+      },
+      {
+        "commodity": "Walesko Cryptokey (Recalled)",
+        "buy": null,
+        "sell": 160000,
+        "stockScu": null,
+        "currency": "aUEC/SCU",
+        "buyTerminal": null,
+        "sellTerminal": "GrimHEX",
+        "containerSizes": [
+          32,
+          24,
+          16,
+          8,
+          4,
+          2,
+          1
+        ],
+        "updatedAt": "2026-12-28T12:51:50.000Z"
       },
       {
         "commodity": "Waste",
@@ -12561,7 +12702,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-22T15:11:38.000Z"
+        "updatedAt": "2026-12-28T12:48:28.000Z"
       },
       {
         "commodity": "WiDoW",
@@ -12580,7 +12721,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-22T15:11:38.000Z"
+        "updatedAt": "2026-12-28T12:48:28.000Z"
       },
       {
         "commodity": "Xa'Pyen",
@@ -12599,7 +12740,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-19T23:34:46.000Z"
+        "updatedAt": "2026-12-28T12:50:51.000Z"
       },
       {
         "commodity": "Year of the Rat Envelope",
@@ -12618,7 +12759,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-19T23:33:14.000Z"
+        "updatedAt": "2026-12-28T12:48:40.000Z"
       }
     ],
     "ruin-station": [
@@ -12639,7 +12780,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-25T08:21:05.000Z"
+        "updatedAt": "2026-12-28T21:20:54.000Z"
       },
       {
         "commodity": "Agricultural Supplies",
@@ -12655,7 +12796,7 @@
           16,
           8
         ],
-        "updatedAt": "2026-12-25T08:20:51.000Z"
+        "updatedAt": "2026-12-28T21:20:32.000Z"
       },
       {
         "commodity": "Altruciatoxin",
@@ -12674,7 +12815,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-25T08:20:51.000Z"
+        "updatedAt": "2026-12-28T21:20:32.000Z"
       },
       {
         "commodity": "Aluminum",
@@ -12693,7 +12834,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-25T08:21:14.000Z"
+        "updatedAt": "2026-12-28T21:21:08.000Z"
       },
       {
         "commodity": "Ammonia",
@@ -12712,7 +12853,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-25T08:21:02.000Z"
+        "updatedAt": "2026-12-28T21:20:40.000Z"
       },
       {
         "commodity": "Aphorite",
@@ -12731,7 +12872,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-25T08:21:32.000Z"
+        "updatedAt": "2026-12-28T21:21:36.000Z"
       },
       {
         "commodity": "Argon",
@@ -12750,7 +12891,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-25T08:21:02.000Z"
+        "updatedAt": "2026-12-28T21:20:40.000Z"
       },
       {
         "commodity": "Aslarite",
@@ -12788,7 +12929,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-25T08:21:02.000Z"
+        "updatedAt": "2026-12-28T21:20:40.000Z"
       },
       {
         "commodity": "Bioplastic",
@@ -12807,12 +12948,12 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-25T08:21:02.000Z"
+        "updatedAt": "2026-12-28T21:20:40.000Z"
       },
       {
         "commodity": "Borase",
         "buy": null,
-        "sell": 25000,
+        "sell": 27000,
         "stockScu": 1084,
         "currency": "aUEC/SCU",
         "buyTerminal": null,
@@ -12826,7 +12967,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-25T08:21:05.000Z"
+        "updatedAt": "2026-12-28T21:20:54.000Z"
       },
       {
         "commodity": "Carbon",
@@ -12845,7 +12986,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-25T08:21:05.000Z"
+        "updatedAt": "2026-12-28T21:20:54.000Z"
       },
       {
         "commodity": "Chlorine",
@@ -12864,7 +13005,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-25T08:21:05.000Z"
+        "updatedAt": "2026-12-28T21:20:54.000Z"
       },
       {
         "commodity": "Compboard",
@@ -12883,7 +13024,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-25T08:21:32.000Z"
+        "updatedAt": "2026-12-28T21:21:40.000Z"
       },
       {
         "commodity": "Construction Materials",
@@ -12921,7 +13062,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-25T08:21:10.000Z"
+        "updatedAt": "2026-12-28T21:20:58.000Z"
       },
       {
         "commodity": "Corundum",
@@ -12940,7 +13081,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-25T08:21:14.000Z"
+        "updatedAt": "2026-12-28T21:21:08.000Z"
       },
       {
         "commodity": "Distilled Spirits",
@@ -12959,7 +13100,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-25T08:21:10.000Z"
+        "updatedAt": "2026-12-28T21:20:58.000Z"
       },
       {
         "commodity": "Dolivine",
@@ -12978,7 +13119,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-25T08:21:37.000Z"
+        "updatedAt": "2026-12-28T21:21:40.000Z"
       },
       {
         "commodity": "Dymantium",
@@ -12997,7 +13138,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-25T08:21:37.000Z"
+        "updatedAt": "2026-12-28T21:21:40.000Z"
       },
       {
         "commodity": "DynaFlex",
@@ -13013,7 +13154,7 @@
           16,
           8
         ],
-        "updatedAt": "2026-12-25T08:21:10.000Z"
+        "updatedAt": "2026-12-28T21:20:58.000Z"
       },
       {
         "commodity": "Fluorine",
@@ -13032,12 +13173,12 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-25T08:20:51.000Z"
+        "updatedAt": "2026-12-28T21:20:32.000Z"
       },
       {
         "commodity": "Fresh Food",
         "buy": null,
-        "sell": 24000,
+        "sell": 23000,
         "stockScu": 48,
         "currency": "aUEC/SCU",
         "buyTerminal": null,
@@ -13051,7 +13192,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-25T08:21:37.000Z"
+        "updatedAt": "2026-12-28T21:21:40.000Z"
       },
       {
         "commodity": "Gasping Weevil Eggs",
@@ -13143,7 +13284,7 @@
           16,
           8
         ],
-        "updatedAt": "2026-12-25T08:20:27.000Z"
+        "updatedAt": "2026-12-28T21:19:34.000Z"
       },
       {
         "commodity": "Hephaestanite",
@@ -13162,7 +13303,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-25T08:21:10.000Z"
+        "updatedAt": "2026-12-28T21:20:58.000Z"
       },
       {
         "commodity": "HexaPolyMesh Coating",
@@ -13200,7 +13341,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-25T08:21:14.000Z"
+        "updatedAt": "2026-12-28T21:21:08.000Z"
       },
       {
         "commodity": "Hydrogen",
@@ -13219,7 +13360,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-25T08:21:18.000Z"
+        "updatedAt": "2026-12-28T21:21:12.000Z"
       },
       {
         "commodity": "Hydrogen Fuel",
@@ -13276,7 +13417,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-25T08:21:18.000Z"
+        "updatedAt": "2026-12-28T21:21:12.000Z"
       },
       {
         "commodity": "Janalite",
@@ -13314,7 +13455,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-25T08:21:18.000Z"
+        "updatedAt": "2026-12-28T21:21:12.000Z"
       },
       {
         "commodity": "Lindinium",
@@ -13371,13 +13512,13 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-25T08:21:18.000Z"
+        "updatedAt": "2026-12-28T21:21:12.000Z"
       },
       {
         "commodity": "Mercury",
         "buy": null,
         "sell": 1000,
-        "stockScu": 2676,
+        "stockScu": 474,
         "currency": "aUEC/SCU",
         "buyTerminal": null,
         "sellTerminal": "Ruin Station",
@@ -13390,7 +13531,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-25T08:21:22.000Z"
+        "updatedAt": "2026-12-28T21:21:18.000Z"
       },
       {
         "commodity": "Methane",
@@ -13409,7 +13550,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-25T08:21:22.000Z"
+        "updatedAt": "2026-12-28T21:21:18.000Z"
       },
       {
         "commodity": "Neon",
@@ -13428,7 +13569,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-25T08:21:22.000Z"
+        "updatedAt": "2026-12-28T21:21:18.000Z"
       },
       {
         "commodity": "Nitrogen",
@@ -13447,7 +13588,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-25T08:21:22.000Z"
+        "updatedAt": "2026-12-28T21:21:18.000Z"
       },
       {
         "commodity": "Omnapoxy",
@@ -13466,7 +13607,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-25T08:21:26.000Z"
+        "updatedAt": "2026-12-28T21:21:26.000Z"
       },
       {
         "commodity": "Ouratite",
@@ -13539,7 +13680,7 @@
           16,
           8
         ],
-        "updatedAt": "2026-12-25T08:20:27.000Z"
+        "updatedAt": "2026-12-28T21:19:34.000Z"
       },
       {
         "commodity": "Pressurized Ice",
@@ -13556,7 +13697,7 @@
           8,
           4
         ],
-        "updatedAt": "2026-12-25T08:20:27.000Z"
+        "updatedAt": "2026-12-28T21:19:34.000Z"
       },
       {
         "commodity": "Processed Food",
@@ -13573,7 +13714,7 @@
           8,
           4
         ],
-        "updatedAt": "2026-12-25T08:20:34.000Z"
+        "updatedAt": "2026-12-28T21:19:34.000Z"
       },
       {
         "commodity": "Prota",
@@ -13630,7 +13771,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-25T08:21:26.000Z"
+        "updatedAt": "2026-12-28T21:21:26.000Z"
       },
       {
         "commodity": "Quartz",
@@ -13649,7 +13790,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-25T08:21:26.000Z"
+        "updatedAt": "2026-12-28T21:21:26.000Z"
       },
       {
         "commodity": "Re-Authorizer Cryptokey (Recalled)",
@@ -13720,7 +13861,7 @@
           32,
           24
         ],
-        "updatedAt": "2026-12-25T08:20:27.000Z"
+        "updatedAt": "2026-12-28T21:19:34.000Z"
       },
       {
         "commodity": "Riccite",
@@ -13777,7 +13918,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-25T08:21:26.000Z"
+        "updatedAt": "2026-12-28T21:21:26.000Z"
       },
       {
         "commodity": "Ship Ammunition",
@@ -13834,7 +13975,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-25T08:20:34.000Z"
+        "updatedAt": "2026-12-28T21:19:40.000Z"
       },
       {
         "commodity": "Ship Ammunition - Size 3",
@@ -13853,7 +13994,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-25T08:20:38.000Z"
+        "updatedAt": "2026-12-28T21:19:40.000Z"
       },
       {
         "commodity": "Ship Ammunition - Size 4",
@@ -13872,7 +14013,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-25T08:20:38.000Z"
+        "updatedAt": "2026-12-28T21:19:40.000Z"
       },
       {
         "commodity": "Ship Ammunition - Size 5",
@@ -13910,7 +14051,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-25T08:20:38.000Z"
+        "updatedAt": "2026-12-28T21:19:43.000Z"
       },
       {
         "commodity": "Ship Ammunition - Size 7",
@@ -13929,7 +14070,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-25T08:20:41.000Z"
+        "updatedAt": "2026-12-28T21:19:43.000Z"
       },
       {
         "commodity": "Ship Decoy Countermeasures",
@@ -13948,7 +14089,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-25T08:20:41.000Z"
+        "updatedAt": "2026-12-28T21:19:43.000Z"
       },
       {
         "commodity": "Ship Noise Countermeasures",
@@ -13967,7 +14108,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-25T08:20:41.000Z"
+        "updatedAt": "2026-12-28T21:19:43.000Z"
       },
       {
         "commodity": "Silicon",
@@ -13983,7 +14124,7 @@
           16,
           8
         ],
-        "updatedAt": "2026-12-25T08:20:34.000Z"
+        "updatedAt": "2026-12-28T21:19:40.000Z"
       },
       {
         "commodity": "Steel",
@@ -14002,7 +14143,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-25T08:21:29.000Z"
+        "updatedAt": "2026-12-28T21:21:30.000Z"
       },
       {
         "commodity": "Stileron",
@@ -14040,7 +14181,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-25T08:21:29.000Z"
+        "updatedAt": "2026-12-28T21:21:30.000Z"
       },
       {
         "commodity": "Taranite",
@@ -14078,7 +14219,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-25T08:21:29.000Z"
+        "updatedAt": "2026-12-28T21:21:30.000Z"
       },
       {
         "commodity": "Titanium",
@@ -14097,7 +14238,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-25T08:21:29.000Z"
+        "updatedAt": "2026-12-28T21:21:36.000Z"
       },
       {
         "commodity": "Torite",
@@ -14135,7 +14276,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-25T08:21:32.000Z"
+        "updatedAt": "2026-12-28T21:21:36.000Z"
       },
       {
         "commodity": "Waste",
@@ -14154,7 +14295,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-25T08:20:51.000Z"
+        "updatedAt": "2026-12-28T21:20:32.000Z"
       },
       {
         "commodity": "Xa'Pyen",
@@ -14173,7 +14314,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-25T08:21:32.000Z"
+        "updatedAt": "2026-12-28T21:21:36.000Z"
       },
       {
         "commodity": "Year of the Rat Envelope",
@@ -14200,7 +14341,7 @@
         "commodity": "Agricultural Supplies",
         "buy": null,
         "sell": 1500,
-        "stockScu": 26,
+        "stockScu": 247,
         "currency": "aUEC/SCU",
         "buyTerminal": null,
         "sellTerminal": "Stanton Gateway (Pyro)",
@@ -14213,7 +14354,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T15:24:42.000Z"
+        "updatedAt": "2026-12-27T17:57:22.000Z"
       },
       {
         "commodity": "Aluminum",
@@ -14229,7 +14370,7 @@
           16,
           8
         ],
-        "updatedAt": "2026-12-27T15:23:28.000Z"
+        "updatedAt": "2026-12-27T17:56:56.000Z"
       },
       {
         "commodity": "Argon",
@@ -14245,7 +14386,7 @@
           16,
           8
         ],
-        "updatedAt": "2026-12-27T15:23:28.000Z"
+        "updatedAt": "2026-12-27T17:56:56.000Z"
       },
       {
         "commodity": "Astatine",
@@ -14264,7 +14405,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T15:24:42.000Z"
+        "updatedAt": "2026-12-27T17:57:22.000Z"
       },
       {
         "commodity": "Carbon",
@@ -14302,7 +14443,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T15:24:42.000Z"
+        "updatedAt": "2026-12-27T17:57:22.000Z"
       },
       {
         "commodity": "Construction Materials",
@@ -14345,8 +14486,8 @@
       {
         "commodity": "Distilled Spirits",
         "buy": null,
-        "sell": 1900,
-        "stockScu": 4180,
+        "sell": 1800,
+        "stockScu": 2528,
         "currency": "aUEC/SCU",
         "buyTerminal": null,
         "sellTerminal": "Stanton Gateway (Pyro)",
@@ -14359,7 +14500,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T15:24:42.000Z"
+        "updatedAt": "2026-12-27T17:57:22.000Z"
       },
       {
         "commodity": "Fluorine",
@@ -14395,7 +14536,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T15:23:28.000Z"
+        "updatedAt": "2026-12-27T17:56:56.000Z"
       },
       {
         "commodity": "Human Food Bars",
@@ -14414,7 +14555,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T15:24:42.000Z"
+        "updatedAt": "2026-12-27T17:57:22.000Z"
       },
       {
         "commodity": "Hydrogen",
@@ -14468,7 +14609,7 @@
           16,
           8
         ],
-        "updatedAt": "2026-12-27T15:23:28.000Z"
+        "updatedAt": "2026-12-27T17:56:56.000Z"
       },
       {
         "commodity": "Luminalia Gift",
@@ -15695,7 +15836,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T13:01:54.000Z"
+        "updatedAt": "2026-12-28T00:04:25.000Z"
       },
       {
         "commodity": "Agricultural Supplies",
@@ -15714,13 +15855,13 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T13:03:13.000Z"
+        "updatedAt": "2026-12-28T00:05:28.000Z"
       },
       {
         "commodity": "Aluminum",
         "buy": null,
         "sell": 3300,
-        "stockScu": 6,
+        "stockScu": 8,
         "currency": "aUEC/SCU",
         "buyTerminal": null,
         "sellTerminal": "Levski",
@@ -15733,7 +15874,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T13:03:13.000Z"
+        "updatedAt": "2026-12-28T00:05:28.000Z"
       },
       {
         "commodity": "Ammonia",
@@ -15752,7 +15893,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T13:03:18.000Z"
+        "updatedAt": "2026-12-28T00:06:23.000Z"
       },
       {
         "commodity": "Aphorite",
@@ -15771,7 +15912,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T13:03:18.000Z"
+        "updatedAt": "2026-12-28T00:06:23.000Z"
       },
       {
         "commodity": "Argon",
@@ -15790,7 +15931,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T13:03:18.000Z"
+        "updatedAt": "2026-12-28T00:06:23.000Z"
       },
       {
         "commodity": "Aslarite",
@@ -15828,13 +15969,13 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T13:03:18.000Z"
+        "updatedAt": "2026-12-28T00:06:23.000Z"
       },
       {
         "commodity": "Atlasium",
         "buy": null,
-        "sell": 92000,
-        "stockScu": 14,
+        "sell": 91000,
+        "stockScu": 7,
         "currency": "aUEC/SCU",
         "buyTerminal": null,
         "sellTerminal": "Levski",
@@ -15847,7 +15988,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T13:03:23.000Z"
+        "updatedAt": "2026-12-28T00:07:23.000Z"
       },
       {
         "commodity": "Audio-Visual Equipment",
@@ -15885,7 +16026,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T13:03:23.000Z"
+        "updatedAt": "2026-12-28T00:07:23.000Z"
       },
       {
         "commodity": "Beryl",
@@ -15921,7 +16062,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T13:03:23.000Z"
+        "updatedAt": "2026-12-28T00:07:23.000Z"
       },
       {
         "commodity": "Bioplastic",
@@ -15940,7 +16081,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T13:03:23.000Z"
+        "updatedAt": "2026-12-28T00:07:23.000Z"
       },
       {
         "commodity": "Borase",
@@ -15959,7 +16100,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T13:03:23.000Z"
+        "updatedAt": "2026-12-28T00:07:23.000Z"
       },
       {
         "commodity": "Carbon",
@@ -16070,7 +16211,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T13:02:18.000Z"
+        "updatedAt": "2026-12-28T00:04:25.000Z"
       },
       {
         "commodity": "Copper",
@@ -16108,7 +16249,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T13:01:54.000Z"
+        "updatedAt": "2026-12-28T00:04:25.000Z"
       },
       {
         "commodity": "Degnous Root",
@@ -16545,7 +16686,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T13:01:59.000Z"
+        "updatedAt": "2026-12-28T00:04:25.000Z"
       },
       {
         "commodity": "Janalite",
@@ -16950,7 +17091,7 @@
         "commodity": "Recycled Material Composite",
         "buy": null,
         "sell": 6000,
-        "stockScu": 27,
+        "stockScu": 1261,
         "currency": "aUEC/SCU",
         "buyTerminal": null,
         "sellTerminal": "Levski",
@@ -16963,7 +17104,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-25T06:47:21.000Z"
+        "updatedAt": "2026-12-27T13:04:33.000Z"
       },
       {
         "commodity": "Revenant Tree Pollen",
@@ -16982,7 +17123,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T13:03:13.000Z"
+        "updatedAt": "2026-12-28T00:05:28.000Z"
       },
       {
         "commodity": "Riccite",
@@ -17077,7 +17218,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-26T21:49:12.000Z"
+        "updatedAt": "2026-12-28T00:04:25.000Z"
       },
       {
         "commodity": "Ship Ammunition - Size 2",
@@ -17096,7 +17237,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-26T21:49:12.000Z"
+        "updatedAt": "2026-12-28T00:04:25.000Z"
       },
       {
         "commodity": "Ship Ammunition - Size 3",
@@ -17495,7 +17636,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-27T13:03:13.000Z"
+        "updatedAt": "2026-12-28T00:05:28.000Z"
       },
       {
         "commodity": "Xa'Pyen",
@@ -17535,13 +17676,13 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-25T10:03:31.000Z"
+        "updatedAt": "2026-12-27T20:40:20.000Z"
       },
       {
         "commodity": "Medical Supplies",
         "buy": null,
-        "sell": 5800,
-        "stockScu": 56,
+        "sell": 4800,
+        "stockScu": 11,
         "currency": "aUEC/SCU",
         "buyTerminal": null,
         "sellTerminal": "Nyx Gateway (Pyro)",
@@ -17554,7 +17695,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-25T09:57:51.000Z"
+        "updatedAt": "2026-12-27T20:44:36.000Z"
       },
       {
         "commodity": "Processed Food",
@@ -17573,7 +17714,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-25T09:57:51.000Z"
+        "updatedAt": "2026-12-27T20:44:36.000Z"
       },
       {
         "commodity": "Quantum Fuel",
@@ -17592,7 +17733,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-25T10:03:31.000Z"
+        "updatedAt": "2026-12-27T20:40:20.000Z"
       },
       {
         "commodity": "Recycled Material Composite",
@@ -17611,7 +17752,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-25T10:03:31.000Z"
+        "updatedAt": "2026-12-27T20:40:20.000Z"
       },
       {
         "commodity": "Ship Ammunition - Size 1",
@@ -17630,7 +17771,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-25T10:03:31.000Z"
+        "updatedAt": "2026-12-27T20:40:20.000Z"
       },
       {
         "commodity": "Ship Ammunition - Size 2",
@@ -17649,7 +17790,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-25T10:03:31.000Z"
+        "updatedAt": "2026-12-27T20:42:03.000Z"
       },
       {
         "commodity": "Ship Ammunition - Size 3",
@@ -17668,7 +17809,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-25T10:03:31.000Z"
+        "updatedAt": "2026-12-27T20:42:03.000Z"
       },
       {
         "commodity": "Ship Ammunition - Size 4",
@@ -17687,7 +17828,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-25T10:03:31.000Z"
+        "updatedAt": "2026-12-27T20:42:03.000Z"
       },
       {
         "commodity": "Ship Ammunition - Size 5",
@@ -17763,7 +17904,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-25T10:03:31.000Z"
+        "updatedAt": "2026-12-27T20:42:19.000Z"
       },
       {
         "commodity": "Ship Noise Countermeasures",
@@ -17788,7 +17929,7 @@
         "commodity": "Stileron",
         "buy": null,
         "sell": 140000,
-        "stockScu": 96,
+        "stockScu": 95,
         "currency": "aUEC/SCU",
         "buyTerminal": null,
         "sellTerminal": "Nyx Gateway (Pyro)",
@@ -17801,13 +17942,13 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-25T09:57:51.000Z"
+        "updatedAt": "2026-12-27T20:44:36.000Z"
       },
       {
         "commodity": "Stims",
         "buy": null,
-        "sell": 5500,
-        "stockScu": 352,
+        "sell": 5300,
+        "stockScu": 342,
         "currency": "aUEC/SCU",
         "buyTerminal": null,
         "sellTerminal": "Nyx Gateway (Pyro)",
@@ -17820,7 +17961,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-25T09:57:51.000Z"
+        "updatedAt": "2026-12-27T20:44:51.000Z"
       },
       {
         "commodity": "Waste",
@@ -17839,7 +17980,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-25T09:57:51.000Z"
+        "updatedAt": "2026-12-27T20:44:36.000Z"
       }
     ],
     "pyro-gateway-nyx": [
@@ -17847,7 +17988,7 @@
         "commodity": "Construction Materials",
         "buy": null,
         "sell": 11000,
-        "stockScu": 1031,
+        "stockScu": 948,
         "currency": "aUEC/SCU",
         "buyTerminal": null,
         "sellTerminal": "Pyro Gateway (Nyx)",
@@ -17860,13 +18001,13 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-26T14:28:33.000Z"
+        "updatedAt": "2026-12-28T19:22:58.000Z"
       },
       {
         "commodity": "Distilled Spirits",
         "buy": null,
         "sell": 1900,
-        "stockScu": 3672,
+        "stockScu": 390,
         "currency": "aUEC/SCU",
         "buyTerminal": null,
         "sellTerminal": "Pyro Gateway (Nyx)",
@@ -17879,7 +18020,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T08:27:43.000Z"
+        "updatedAt": "2026-12-28T19:22:58.000Z"
       },
       {
         "commodity": "Gold",
@@ -17898,7 +18039,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T08:30:44.000Z"
+        "updatedAt": "2026-12-28T19:23:08.000Z"
       },
       {
         "commodity": "Hydrogen Fuel",
@@ -17961,7 +18102,7 @@
         "commodity": "Recycled Material Composite",
         "buy": 10710,
         "sell": 7100,
-        "stockScu": 1012,
+        "stockScu": 1050,
         "currency": "aUEC/SCU",
         "buyTerminal": "Platinum Pyro Gateway (Nyx)",
         "sellTerminal": "Pyro Gateway (Nyx)",
@@ -17974,7 +18115,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-26T14:28:33.000Z"
+        "updatedAt": "2026-12-28T19:23:08.000Z"
       },
       {
         "commodity": "Ship Ammunition",
@@ -17993,7 +18134,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T08:30:44.000Z"
+        "updatedAt": "2026-12-28T19:22:58.000Z"
       },
       {
         "commodity": "Ship Ammunition - Size 1",
@@ -18183,7 +18324,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T08:27:43.000Z"
+        "updatedAt": "2026-12-28T19:22:58.000Z"
       },
       {
         "commodity": "Waste",
@@ -18202,7 +18343,7 @@
           2,
           1
         ],
-        "updatedAt": "2026-12-24T08:27:43.000Z"
+        "updatedAt": "2026-12-28T19:22:58.000Z"
       }
     ]
   }
